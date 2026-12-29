@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime Detail | Estética Automotiva de Alto Padrão</title>
+    <meta name="description" content="Estética automotiva especializada em proteção, vitrificação de pintura e detalhamento minucioso para veículos premium e superesportivos.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root{
+  --ink:#17191b;
+  --ink-soft:#292c2f;
+  --paper:#f2f0eb;
+  --paper-deep:#e8e5de;
+  --white:#fff;
+  --muted:#777a7b;
+  --line:rgba(23,25,27,.13);
+  --accent:#bd572f;
+  --accent-dark:#934124;
+  --serif:Georgia,"Times New Roman",serif;
+  --sans:"DM Sans",sans-serif;
+  --display:"Manrope",sans-serif;
+  --max:1240px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{font:inherit}
+.container{width:min(var(--max),calc(100% - 64px));margin-inline:auto}
+::selection{background:var(--accent);color:white}
+
+/* Navegação */
+header{position:fixed;z-index:1000;inset:0 0 auto;padding:20px 0;color:#fff;transition:background .3s var(--ease),padding .3s var(--ease),border-color .3s var(--ease);border-bottom:1px solid transparent}
+header.scrolled{padding:13px 0;background:rgba(20,22,23,.94);backdrop-filter:blur(16px);border-color:rgba(255,255,255,.12)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:32px}
+.logo{display:inline-flex;align-items:center;min-width:150px}
+.brand-logo{width:auto;height:42px;max-width:190px;object-fit:contain;object-position:left center}
+.nav-menu{display:flex;align-items:center;gap:clamp(18px,2.5vw,36px);list-style:none}
+.nav-link{font-size:11px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:rgba(255,255,255,.76);transition:color .2s}
+.nav-link:hover{color:#fff}
+.header-actions{display:flex;align-items:center}
+.btn-luxury{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:0 22px;border:1px solid rgba(255,255,255,.42);background:transparent;color:#fff;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;transition:background .25s,border-color .25s,color .25s,transform .25s;cursor:pointer}
+.btn-luxury:hover{background:#fff;border-color:#fff;color:var(--ink);transform:translateY(-2px)}
+.btn-luxury-solid{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn-luxury-solid:hover{background:var(--accent-dark);border-color:var(--accent-dark);color:#fff}
+.btn-luxury-ghost{border-color:rgba(255,255,255,.35);background:rgba(20,20,20,.12)}
+.menu-toggle{display:none;background:none;border:0;color:white;padding:8px;cursor:pointer}
+
+/* Abertura */
+.hero{position:relative;display:flex;align-items:center;min-height:min(850px,100svh);height:820px;max-height:980px;background:#17191b;color:#fff;overflow:hidden}
+.hero-bg-wrapper{position:absolute;inset:0;z-index:0}
+.hero-img{width:100%;height:100%;object-fit:cover;object-position:center 56%;filter:brightness(.69) saturate(.78)}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,15,16,.94) 0%,rgba(13,15,16,.78) 38%,rgba(13,15,16,.22) 76%,rgba(13,15,16,.12) 100%),linear-gradient(0deg,rgba(13,15,16,.55),transparent 35%)}
+.hero .container{position:relative;z-index:1}
+.hero-content{max-width:720px;padding-top:82px}
+.hero-tagline,.section-tag{display:flex;align-items:center;gap:12px;font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+.hero-tagline{color:#E47B7B;margin-bottom:27px}
+.hero-tagline:before,.section-tag:before{content:"";display:block;width:30px;height:1px;background:currentColor}
+.hero-title{max-width:780px;font-family:var(--display);font-size:clamp(48px,6.2vw,86px);font-weight:600;line-height:.99;letter-spacing:-.065em}
+.hero-title span{display:block;color:	#D65A5A}
+.hero-subtitle{max-width:520px;margin-top:27px;color:rgba(255,255,255,.76);font-size:15px;line-height:1.85}
+.hero-buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:35px}
+.hero-badges{display:flex;flex-wrap:wrap;gap:28px;margin-top:55px;padding-top:22px;border-top:1px solid rgba(255,255,255,.24);max-width:570px}
+.badge-item{display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.82);font-size:11px;letter-spacing:.04em}
+.badge-item svg{color:	#D65A5A;flex:none}
+
+/* Serviços: composição em catálogo */
+.services-section{padding:124px 0 132px;background:var(--paper)}
+.section-header{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,.55fr);column-gap:70px;align-items:end;margin-bottom:54px}
+.section-header .section-tag{grid-column:1/-1;color:var(--accent);margin-bottom:19px}
+.section-title{font-family:var(--display);font-size:clamp(36px,4.3vw,58px);font-weight:600;line-height:1.06;letter-spacing:-.055em;max-width:700px}
+.section-description{max-width:390px;color:var(--muted);font-size:14px;line-height:1.85;padding-bottom:4px}
+.services-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 22px}
+.service-card{min-width:0;background:transparent;border-top:1px solid var(--line);padding-top:14px;transition:transform .3s var(--ease)}
+.service-card:hover{transform:translateY(-4px)}
+.service-img-wrap{height:225px;position:relative;overflow:hidden;background:#d8d5ce}
+.service-img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease);filter:saturate(.82)}
+.service-card:hover .service-img{transform:scale(1.045)}
+.service-badge{position:absolute;left:14px;bottom:14px;background:var(--paper);color:var(--ink);padding:7px 10px;font-size:9px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.service-content{padding:22px 2px 0}
+.service-name{font-family:var(--display);font-size:21px;font-weight:700;letter-spacing:-.04em}
+.service-desc{margin-top:10px;color:#686b6c;font-size:13px;line-height:1.8;min-height:70px}
+.service-benefits{list-style:none;margin:15px 0 21px;display:grid;gap:8px}
+.service-benefits li{display:flex;align-items:flex-start;gap:8px;color:#55595a;font-size:11px}
+.service-benefits svg{flex:none;color:var(--accent);margin-top:2px}
+.service-content .btn-luxury{min-height:42px;padding:0 14px;border-color:var(--ink);color:var(--ink);font-size:9px}
+.service-content .btn-luxury:hover{background:var(--ink);color:#fff}
+
+/* Comparativo: bloco escuro */
+.before-after-section{padding:112px 0 120px;background:var(--ink);color:#fff}
+.before-after-section .section-header{grid-template-columns:1fr minmax(260px,.55fr);margin-bottom:38px}
+.before-after-section .section-tag{color:	#D65A5A}
+.before-after-section .section-description{color:rgba(255,255,255,.58)}
+.comparison-container{position:relative;height:clamp(330px,48vw,590px);overflow:hidden;background:#303437;cursor:ew-resize;touch-action:pan-y;user-select:none}
+.comparison-container img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.comparison-before{clip-path:inset(0 50% 0 0)}
+.comparison-after{clip-path:inset(0 0 0 50%)}
+.comparison-slider{position:absolute;top:0;bottom:0;left:50%;width:2px;background:white;transform:translateX(-50%);z-index:3}
+.comparison-slider:before{content:"↔";position:absolute;left:50%;top:50%;width:48px;height:48px;display:grid;place-items:center;transform:translate(-50%,-50%);border:1px solid white;border-radius:50%;background:var(--accent);color:#fff;font-size:19px}
+.comparison-label{position:absolute;top:20px;padding:8px 12px;background:rgba(20,22,23,.72);font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:#fff;z-index:4}
+.comparison-label.before{left:20px}.comparison-label.after{right:20px}
+
+/* Galeria: mosaico */
+.gallery-section{padding:126px 0;background:var(--paper-deep)}
+.gallery-section .section-header{margin-bottom:45px}
+.gallery-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:250px 250px;gap:12px}
+.gallery-item{position:relative;overflow:hidden;background:#d1cec7}
+.gallery-item.large{grid-column:span 1;grid-row:span 2}
+.gallery-item.small,.gallery-item.equal{grid-column:span 1}
+.gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease);filter:saturate(.82)}
+.gallery-item:hover img{transform:scale(1.05)}
+.gallery-item:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.42));pointer-events:none}
+
+/* Sobre: editorial */
+.about-section{padding:130px 0;background:#fff}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(45px,8vw,110px)}
+.about-image-wrap{position:relative;min-height:570px;background:#d8d5ce}
+.about-image-wrap img{width:100%;height:570px;object-fit:cover}
+.about-content{max-width:530px}
+.about-content .section-tag{color:var(--accent);margin-bottom:22px}
+.about-content .section-title{font-size:clamp(37px,4vw,54px)}
+.about-content p{margin-top:22px;color:#6e7273;font-size:14px;line-height:1.9}
+.features-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px 25px;margin-top:35px;padding-top:26px;border-top:1px solid var(--line)}
+.feature-item{display:flex;align-items:flex-start;gap:12px}
+.feature-item svg{color:var(--accent);flex:none}
+.feature-item h4{font-size:12px;font-weight:700}
+.feature-item p{margin:4px 0 0;font-size:11px;line-height:1.6;color:var(--muted)}
+
+/* Depoimentos */
+.testimonials-section{padding:112px 0 122px;background:#e5e1d9}
+.testimonials-section .section-header{margin-bottom:42px}
+.testimonials-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.testimonial-card{padding:30px;background:var(--paper);border:1px solid rgba(23,25,27,.08);display:flex;flex-direction:column;min-height:250px}
+.testimonial-card p{font-family:var(--serif);font-size:19px;line-height:1.55;color:#303334}
+.testimonial-card .testimonial-author{margin-top:auto;padding-top:28px;font-family:var(--sans);font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.testimonial-stars{color:var(--accent);letter-spacing:.2em;font-size:12px;margin-bottom:20px}
+
+/* FAQ */
+.faq-section{padding:125px 0;background:#fff}
+.faq-section .section-header{display:block;max-width:650px;margin-bottom:45px}
+.faq-section .section-description{margin-top:18px;max-width:460px}
+.faq-list{max-width:900px;margin-left:auto;border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-trigger{width:100%;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:23px 0;border:0;background:none;text-align:left;color:var(--ink);font-family:var(--display);font-size:17px;font-weight:600;cursor:pointer}
+.faq-icon{flex:none;color:var(--accent);transition:transform .25s}
+.faq-item.active .faq-icon{transform:rotate(180deg)}
+.faq-answer{display:none;max-width:700px;padding:0 40px 24px 0;color:var(--muted);font-size:13px;line-height:1.9}
+.faq-item.active .faq-answer{display:block}
+
+/* Chamada final */
+.cta-section{position:relative;padding:105px 0;background:#222628;color:#fff;overflow:hidden}
+.cta-section:before{content:"";position:absolute;width:520px;height:520px;border:1px solid rgba(255,255,255,.1);border-radius:50%;right:-120px;top:-250px}
+.cta-section:after{content:"";position:absolute;width:350px;height:350px;border:1px solid rgba(255,255,255,.08);border-radius:50%;right:10px;top:-160px}
+.cta-wrapper{position:relative;z-index:1;max-width:790px}
+.cta-wrapper .hero-tagline{color:	#D65A5A}
+.cta-title{font-family:var(--display);font-size:clamp(38px,5vw,64px);font-weight:600;line-height:1.04;letter-spacing:-.055em;max-width:760px}
+.cta-desc{max-width:540px;margin:22px 0 30px;color:rgba(255,255,255,.68);font-size:14px;line-height:1.8}
+
+/* Rodapé */
+footer{padding:76px 0 24px;background:#151819;color:#fff}
+.footer-grid{display:grid;grid-template-columns:1.35fr .8fr .8fr 1fr;gap:45px;padding-bottom:55px}
+.footer-col-about .logo{margin-bottom:22px}
+.footer-col-about .brand-logo{height:38px}
+.footer-col-about p{max-width:300px;color:rgba(255,255,255,.52);font-size:12px;line-height:1.85}
+.footer-heading{margin-bottom:19px;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:	#D65A5A}
+.footer-links{list-style:none;display:grid;gap:11px}
+.footer-links a,.footer-contact-info{color:rgba(255,255,255,.6);font-size:11px;transition:color .2s}
+.footer-links a:hover{color:#fff}
+.footer-contact-info{display:grid;gap:17px}
+.footer-contact-item{display:flex;align-items:flex-start;gap:10px;line-height:1.7}
+.footer-contact-item svg{flex:none;color:	#D65A5A;margin-top:2px}
+.footer-contact-item a:hover{color:#fff}
+.footer-bottom{display:flex;justify-content:space-between;gap:20px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.38);font-size:9px;letter-spacing:.03em}
+.whatsapp-float{position:fixed;right:24px;bottom:24px;z-index:900;width:54px;height:54px;display:grid;place-items:center;border-radius:50%;background:#1fae62;color:white;box-shadow:0 8px 24px rgba(0,0,0,.2);transition:transform .2s}
+.whatsapp-float:hover{transform:translateY(-4px)}
+
+/* Responsividade */
+@media(max-width:1050px){
+ .container{width:min(var(--max),calc(100% - 48px))}
+ .nav-menu{gap:16px}.nav-link{font-size:10px}
+ .services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .footer-grid{grid-template-columns:1.2fr 1fr 1fr;gap:36px}
+ .footer-grid>div:last-child{grid-column:2/4}
+ .gallery-grid{grid-template-rows:220px 220px}
+}
+@media(max-width:760px){
+ .container{width:calc(100% - 40px)}
+ header{padding:15px 0}
+ .brand-logo{height:36px;max-width:155px}
+ .menu-toggle{display:block}
+ .header-actions{gap:8px}
+ .nav-menu{position:fixed;top:0;right:-100%;width:min(340px,85vw);height:100svh;padding:100px 32px 35px;background:#17191b;display:flex;align-items:stretch;flex-direction:column;gap:0;transition:right .35s var(--ease);box-shadow:-20px 0 50px rgba(0,0,0,.2)}
+ .nav-menu.open{right:0}
+ .nav-menu li{border-bottom:1px solid rgba(255,255,255,.12)}
+ .nav-link{display:block;padding:17px 0;font-size:12px}
+ .header-actions .btn-luxury{display:none}
+ .hero{height:auto;min-height:760px;max-height:none}
+ .hero-img{object-position:62% center}
+ .hero-overlay{background:linear-gradient(90deg,rgba(13,15,16,.9),rgba(13,15,16,.56)),linear-gradient(0deg,rgba(13,15,16,.45),transparent 55%)}
+ .hero-content{padding:145px 0 65px}
+ .hero-title{font-size:clamp(47px,12vw,70px)}
+ .hero-subtitle{font-size:14px}
+ .hero-badges{margin-top:40px;gap:18px}
+ .section-header,.before-after-section .section-header{display:block;margin-bottom:35px}
+ .section-description{margin-top:17px;max-width:520px}
+ .services-section,.gallery-section,.about-section,.faq-section{padding:82px 0}
+ .services-grid{grid-template-columns:1fr;gap:30px}
+ .service-img-wrap{height:250px}
+ .service-desc{min-height:0}
+ .before-after-section,.testimonials-section{padding:82px 0}
+ .comparison-container{height:380px}
+ .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:230px 180px 180px}
+ .gallery-item.large{grid-column:span 2;grid-row:span 1}
+ .gallery-item.small,.gallery-item.equal{grid-column:span 1}
+ .about-grid{grid-template-columns:1fr;gap:40px}
+ .about-image-wrap,.about-image-wrap img{min-height:360px;height:360px}
+ .about-content{max-width:none}
+ .testimonials-grid{grid-template-columns:1fr}
+ .testimonial-card{min-height:210px}
+ .faq-list{margin:0}
+ .faq-trigger{font-size:15px;padding:20px 0}
+ .cta-section{padding:82px 0}
+ .footer-grid{grid-template-columns:1fr 1fr;gap:35px 24px}
+ .footer-grid>div:last-child{grid-column:auto}
+ .footer-col-about{grid-column:1/-1}
+ .footer-bottom{flex-direction:column;gap:9px}
+}
+@media(max-width:440px){
+ .container{width:calc(100% - 32px)}
+ .hero{min-height:720px}
+ .hero-buttons{align-items:stretch;flex-direction:column;max-width:320px}
+ .hero-buttons .btn-luxury{width:100%}
+ .hero-badges{flex-direction:column;gap:13px}
+ .gallery-grid{grid-template-rows:210px 150px 150px;gap:8px}
+ .features-grid{grid-template-columns:1fr}
+ .footer-grid{grid-template-columns:1fr}
+ .footer-col-about{grid-column:auto}
+ .footer-bottom{font-size:8px}
+ .whatsapp-float{right:16px;bottom:16px;width:50px;height:50px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
+}
+
+    
+/* Ajustes alinhados às classes reais do HTML original */
+.comparison-wrapper{max-width:100%;margin:0 auto}
+.comparison-container{position:relative;height:clamp(330px,48vw,590px);overflow:hidden;background:#303437;cursor:ew-resize;touch-action:pan-y;user-select:none}
+.comparison-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.comparison-img.before{z-index:1}
+.comparison-img.after{z-index:2;clip-path:polygon(0 0,50% 0,50% 100%,0 100%)}
+.comparison-slider{position:absolute;z-index:5;top:0;bottom:0;left:50%;width:2px;background:#fff;transform:translateX(-50%)}
+.slider-button{position:absolute;left:50%;top:50%;width:48px;height:48px;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;gap:0;border-radius:50%;background:var(--accent);border:1px solid #fff;color:#fff}
+.slider-button svg{width:15px;height:15px}
+.label-tag{position:absolute;z-index:6;top:18px;padding:8px 11px;background:rgba(20,22,23,.72);color:#fff;font-size:9px;font-weight:700;letter-spacing:.13em}
+.label-after{right:18px}.label-before{left:18px}
+.comparison-note{margin-top:14px;color:rgba(255,255,255,.48);font-size:11px}
+.gallery-item{min-height:0}
+.gallery-img{width:100%;height:100%;object-fit:cover}
+.gallery-caption{position:absolute;z-index:2;left:20px;right:20px;bottom:17px;color:#fff}
+.gallery-caption h4{font-family:var(--display);font-size:16px;font-weight:700}
+.gallery-caption p{margin-top:3px;color:rgba(255,255,255,.76);font-size:10px;line-height:1.5}
+.about-image-column{position:relative;min-height:570px}
+.about-main-img{width:100%;height:570px;object-fit:cover;filter:saturate(.82)}
+.about-floating-box{position:absolute;right:-24px;bottom:30px;width:230px;padding:22px;background:var(--accent);color:#fff}
+.about-floating-number{font-family:var(--display);font-size:42px;font-weight:700;line-height:1}
+.about-floating-text{margin-top:8px;font-size:11px;line-height:1.6}
+.about-content>p{color:#6e7273!important;margin:20px 0 0!important}
+.feature-item{display:grid;grid-template-columns:28px 1fr;column-gap:11px;row-gap:4px}
+.feature-icon-box{grid-row:span 2;color:var(--accent)}
+.feature-icon-box svg{width:22px;height:22px}
+.feature-title{font-size:12px;font-weight:700}
+.feature-text{margin:0;color:var(--muted);font-size:11px;line-height:1.6}
+.testimonial-card{position:relative}
+.testimonial-demo-badge{align-self:flex-start;margin-bottom:18px;padding:5px 8px;background:#e6ddd3;color:#85513d;font-size:8px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.stars{display:flex;gap:3px;color:var(--accent);margin-bottom:15px}
+.stars svg{width:14px;height:14px}
+.testimonial-text{font-family:var(--serif);font-size:18px;line-height:1.55;color:#303334}
+.client-info{display:flex;align-items:center;gap:11px;margin-top:auto;padding-top:24px}
+.client-avatar{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:#d8d1c8;color:var(--ink);font-size:12px;font-weight:700}
+.client-name{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.client-vehicle{font-size:10px;color:var(--muted);margin-top:2px}
+.faq-wrapper{max-width:900px;margin-left:auto;border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-trigger{width:100%;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:23px 0;border:0;background:none;text-align:left;color:var(--ink);font-family:var(--display);font-size:17px;font-weight:600;cursor:pointer}
+.faq-icon{flex:none;color:var(--accent);transition:transform .25s}
+.faq-item.active .faq-icon{transform:rotate(180deg)}
+.faq-answer{display:none;max-width:700px;padding:0 40px 24px 0;color:var(--muted);font-size:13px;line-height:1.9}
+.faq-item.active .faq-answer{display:block}
+@media(max-width:760px){
+ .about-image-column,.about-main-img{min-height:360px;height:360px}
+ .about-floating-box{right:12px;bottom:12px;width:190px;padding:16px}
+ .faq-wrapper{margin:0}
+ .gallery-caption{left:13px;right:13px;bottom:12px}
+ .gallery-caption h4{font-size:14px}
+}
+
+    </style>
+</head>
+<body>
+
+    <!-- CABEÇALHO -->
+    <header id="header">
+        <div class="container nav-inner">
+            <a href="#" class="logo" aria-label="Página inicial">
+                <!-- Substitua logo.png pela identidade visual da empresa. -->
+                <img src="logo.png" alt="Logo da empresa" class="brand-logo">
+            </a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#hero" class="nav-link" onclick="closeMenu()">Início</a></li>
+                <li><a href="#servicos" class="nav-link" onclick="closeMenu()">Serviços</a></li>
+                <li><a href="#resultados" class="nav-link" onclick="closeMenu()">Resultados</a></li>
+                <li><a href="#galeria" class="nav-link" onclick="closeMenu()">Galeria</a></li>
+                <li><a href="#sobre" class="nav-link" onclick="closeMenu()">Sobre</a></li>
+                <li><a href="#duvidas" class="nav-link" onclick="closeMenu()">FAQ</a></li>
+            </ul>
+
+            <div class="header-actions">
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20personalizado%20para%20o%20meu%20ve%C3%ADculo." target="_blank" rel="noopener noreferrer" class="btn-luxury">
+                    Contato
+                </a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu de navegação" aria-expanded="false">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION DE LADO A LADO -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-wrapper">
+            <!-- Fotografia automotiva de lateral a lateral alinhada ao visual de referência -->
+            <img src="https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?auto=format&fit=crop&w=2160&q=85" alt="Porsche superesportivo com acabamento premium e detalhamento de pintura" class="hero-img">
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-tagline">Preserve a Perfeição</span>
+                <h1 class="hero-title">
+                    Seu carro <br>merece um
+                    <span>cuidado extraordinário.</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Estética automotiva especializada em proteção, correção técnica e valorização de veículos exclusivos. Tecnologia em vitrificação e detailing de alto nível.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20o%20meu%20carro." target="_blank" rel="noopener noreferrer" class="btn-luxury btn-luxury-solid">
+                        Solicitar Orçamento
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                    <a href="#servicos" class="btn-luxury btn-luxury-ghost">
+                        Conheça Nossos Serviços
+                    </a>
+                </div>
+
+                <div class="hero-badges">
+                    <div class="badge-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            <polyline points="9 12 11 14 15 10"></polyline>
+                        </svg>
+                        <span>Aplicadores Certificados</span>
+                    </div>
+                    <div class="badge-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                        </svg>
+                        <span>Padrão 5 Estrelas</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="services-section" id="servicos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Excelência Técnica</span>
+                <h2 class="section-title">Serviços Especializados</h2>
+                <p class="section-description">Tratamentos sob medida desenvolvidos para devolver e preservar o aspecto de showroom do seu automóvel.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- 1. Polimento Técnico -->
+                <div class="service-card">
+                    <div class="service-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&w=800&q=80" alt="Processo de polimento técnico automotivo" class="service-img">
+                        <span class="service-badge">Correção Máxima</span>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-name">Polimento Técnico</h3>
+                        <p class="service-desc">Remoção cirúrgica de micro-riscos, teias de aranha (swirls) e imperfeições do verniz com medição micrométrica de espessura.</p>
+                        <ul class="service-benefits">
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Recuperação da profundidade de cor
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Brilho espelhado sem hologramas
+                            </li>
+                        </ul>
+                        <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20Polimento%20T%C3%A9cnico." target="_blank" rel="noopener noreferrer" class="btn-luxury">
+                            Agendar via WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 2. Vitrificação de Pintura -->
+                <div class="service-card">
+                    <div class="service-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1601362840469-51e4d8d58785?auto=format&fit=crop&w=800&q=80" alt="Vitrificação de pintura em supercarro" class="service-img">
+                        <span class="service-badge">Proteção 9H</span>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-name">Vitrificação de Pintura</h3>
+                        <p class="service-desc">Aplicação de coating cerâmico com dureza extrema, formando um escudo resistente contra intempéries, raios UV e contaminantes químicos.</p>
+                        <ul class="service-benefits">
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Hidrorrepelência de alta performance
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Proteção contínua de até 3 anos
+                            </li>
+                        </ul>
+                        <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Tenho%20interesse%20em%20Vitrifica%C3%A7%C3%A3o%20de%20Pintura." target="_blank" rel="noopener noreferrer" class="btn-luxury">
+                            Agendar via WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 3. Higienização Interna -->
+                <div class="service-card">
+                    <div class="service-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=800&q=80" alt="Interior detalhado de veículo de luxo" class="service-img">
+                        <span class="service-badge">Ambiente Estéril</span>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-name">Higienização Interna</h3>
+                        <p class="service-desc">Limpeza profunda e desinfecção de tapeçaria, carpetes e teto, eliminando ácaros, odores e bactérias sem agredir tecidos sensíveis.</p>
+                        <ul class="service-benefits">
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Higienização por extração e vapor
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Oxi-sanitização de cabine inclusa
+                            </li>
+                        </ul>
+                        <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20a%20Higieniza%C3%A7%C3%A3o%20Interna." target="_blank" rel="noopener noreferrer" class="btn-luxury">
+                            Agendar via WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 4. Lavagem Detalhada -->
+                <div class="service-card">
+                    <div class="service-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=800&q=80" alt="Lavagem detalhada de precisão com pincelamento" class="service-img">
+                        <span class="service-badge">Zero Swirls</span>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-name">Lavagem Detalhada</h3>
+                        <p class="service-desc">Técnica dos dois baldes com shampoos neutros, pincelamento minucioso de emblemas, grelhas, rodas e caixas de roda sem contato agressivo.</p>
+                        <ul class="service-benefits">
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Secagem com ar filtrado e toalhas nobres
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Condicionamento de borrachas e plásticos
+                            </li>
+                        </ul>
+                        <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Desejo%20agendar%20uma%20Lavagem%20Detalhada." target="_blank" rel="noopener noreferrer" class="btn-luxury">
+                            Agendar via WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 5. Revitalização de Pintura -->
+                <div class="service-card">
+                    <div class="service-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80" alt="Carro esportivo após revitalização de pintura" class="service-img">
+                        <span class="service-badge">Brilho Imediato</span>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-name">Revitalização de Pintura</h3>
+                        <p class="service-desc">Tratamento em etapa única focado em remover a oxidação e devolver o brilho original, ideal para manutenções periódicas ou pré-venda.</p>
+                        <ul class="service-benefits">
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Aplicação de selante sintético
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Excelente custo-benefício estético
+                            </li>
+                        </ul>
+                        <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20or%C3%A7amento%20para%20Revitaliza%C3%A7%C3%A3o%20de%20Pintura." target="_blank" rel="noopener noreferrer" class="btn-luxury">
+                            Agendar via WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 6. Proteção de Bancos e Couros -->
+                <div class="service-card">
+                    <div class="service-img-wrap">
+                        <img src="https://tse3.mm.bing.net/th/id/OIP.de5gcM5lCYx0gbD3MMzfsAHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Bancos de couro automotivo tratados e protegidos" class="service-img">
+                        <span class="service-badge">Toque Acetinado</span>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-name">Proteção de Bancos e Couros</h3>
+                        <p class="service-desc">Hidratação profunda e aplicação de nano-revestimento hidrofóbico para couro, prevenindo rachaduras, ressecamento e manchas de corantes de jeans.</p>
+                        <ul class="service-benefits">
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Mantém o acabamento fosco original
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Barreira anti-manchas e bloqueio UV
+                            </li>
+                        </ul>
+                        <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20proteger%20o%20interior%20e%20bancos%20do%20meu%20carro." target="_blank" rel="noopener noreferrer" class="btn-luxury">
+                            Agendar via WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ANTES E DEPOIS INTERATIVO -->
+    <section class="before-after-section" id="resultados">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Transformação Real</span>
+                <h2 class="section-title">A Precisão do Detalhe</h2>
+                <p class="section-description">Arraste a linha central para comparar o estado de verniz opaco e riscado com a superfície corrigida e vitrificada na Prime Detail.</p>
+            </div>
+
+            <div class="comparison-wrapper">
+                <div class="comparison-container" id="beforeAfterSlider">
+                    <!-- Imagem Antes (Fundo) -->
+                    <img src="images/prime/depois.jpg"
+                        alt="Pintura antes da correção com marcas e swirls"
+                        class="comparison-img before">
+
+                    <!-- Imagem Depois (Com recorte dinâmico) -->
+                    <img src="images/prime/antes.jpg"
+                        alt="Pintura após vitrificação e espelhamento técnico"
+                        class="comparison-img after"
+                        id="afterImage">
+
+                    <div class="comparison-slider" id="sliderHandle">
+                        <div class="slider-button" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                <polyline points="15 18 9 12 15 6"></polyline>
+                            </svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <span class="label-tag label-after">DEPOIS (Espelhamento 9H)</span>
+                    <span class="label-tag label-before">ANTES (Marcas e Swirls)</span>
+                </div>
+                <p class="comparison-note">Demonstração visual do poder de nivelamento térmico do verniz sem desgaste excessivo da camada original.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section class="gallery-section" id="galeria">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Nosso Estúdio</span>
+                <h2 class="section-title">Galeria de Resultados</h2>
+                <p class="section-description">Confira alguns dos projetos executados em ambiente com temperatura e iluminação técnica controladas.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <img src="https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&w=1200&q=80" alt="Supercarro esportivo com reflexo perfeito em estúdio" class="gallery-img">
+                    <div class="gallery-caption">
+                        <h4>Reflexo e Profundidade</h4>
+                        <p>Correção técnica de pintura e aplicação de selante hidrofóbico (Demonstração de portfólio)</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item small">
+                    <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800&q=80" alt="Detalhamento minucioso de rodas e pinças esportivas" class="gallery-img">
+                    <div class="gallery-caption">
+                        <h4>Detalhamento de Rodas</h4>
+                        <p>Descontaminação ferrosa e vitrificação de pinças de freio</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item equal">
+                    <img src="https://images.unsplash.com/photo-1508974239320-0a029497e820?auto=format&fit=crop&w=800&q=80" alt="Cabine de luxo limpa e condicionada" class="gallery-img">
+                    <div class="gallery-caption">
+                        <h4>Interior Imaculado</h4>
+                        <p>Tratamento de couro Nappa e painéis de fibra de carbono</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item equal">
+                    <img src="https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?auto=format&fit=crop&w=800&q=80" alt="Inspeção com luz de LED de alta precisão" class="gallery-img">
+                    <div class="gallery-caption">
+                        <h4>Inspeção Técnica de Verniz</h4>
+                        <p>Análise de defeitos óticos sob iluminação pontual</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item equal">
+                    <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=800&q=80" alt="Veículo finalizado pronto para entrega com brilho molhado" class="gallery-img">
+                    <div class="gallery-caption">
+                        <h4>Entrega Exclusiva</h4>
+                        <p>Proteção de pintura de longa duração para esportivos alemães</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE A MARCA & DIFERENCIAIS -->
+    <section class="about-section" id="sobre">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-column">
+                    <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=1000&q=80" alt="Especialista realizando detalhamento com microfibra" class="about-main-img">
+                    <div class="about-floating-box">
+                        <div class="about-floating-number">100%</div>
+                        <div class="about-floating-text">Compromisso com precisão artesanal e produtos de padrão internacional.</div>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <span class="section-tag">Sobre a Prime Detail</span>
+                    <h2 class="section-title">Onde a paixão automotiva encontra a perfeição científica.</h2>
+                    <p style="color: #C0C5CF; margin-bottom: 1.5rem;">
+                        Nascida do fascínio pela engenharia e estética dos carros esportivos e de coleção, a Prime Detail foi concebida para oferecer uma experiência muito acima das lavagens convencionais.
+                    </p>
+                    <p style="color: var(--text-muted); margin-bottom: 2rem;">
+                        Trabalhamos com um número estritamente limitado de veículos por semana, garantindo que cada curva receba a atenção obsessiva necessária para atingir um resultado verdadeiramente impecável.
+                    </p>
+
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <div class="feature-icon-box">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                    <circle cx="12" cy="7" r="4"></circle>
+                                </svg>
+                            </div>
+                            <h4 class="feature-title">Atendimento Personalizado</h4>
+                            <p class="feature-text">Diagnóstico detalhado prévio para atender exclusivamente as necessidades do seu veículo.</p>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon-box">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                                    <polyline points="2 17 12 22 22 17"></polyline>
+                                    <polyline points="2 12 12 17 22 12"></polyline>
+                                </svg>
+                            </div>
+                            <h4 class="feature-title">Química de Elite</h4>
+                            <p class="feature-text">Importamos compostos de polimento e revestimentos cerâmicos dos melhores laboratórios mundiais.</p>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon-box">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                    <polyline points="14 2 14 8 20 8"></polyline>
+                                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                                    <polyline points="10 9 9 9 8 9"></polyline>
+                                </svg>
+                            </div>
+                            <h4 class="feature-title">Laudo de Espessura</h4>
+                            <p class="feature-text">Mapeamos o micrômetro do verniz antes de qualquer procedimento para segurança total da pintura.</p>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon-box">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                            </div>
+                            <h4 class="feature-title">Cuidado Individual</h4>
+                            <p class="feature-text">Sem esteiras de produção em massa. Seu automóvel recebe tempo integral da nossa equipe de mestres detailers.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEPOIMENTOS (IDENTIFICADOS COMO DEMONSTRAÇÃO COMERCIAL) -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Avaliações Verificadas</span>
+                <h2 class="section-title">A Satisfação dos Proprietários</h2>
+                <p class="section-description">Espaço reservado para depoimentos e avaliações de clientes atendidos em nosso estúdio.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <span class="testimonial-demo-badge">Espaço de Demonstração</span>
+                    <div class="stars">
+                        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    </div>
+                    <p class="testimonial-text">“A vitrificação devolveu o aspecto de novo ao meu 911 GT3. O nível de cuidado com as borrachas, vidros e o acabamento espelhado superou minhas expectativas.”</p>
+                    <div class="client-info">
+                        <div class="client-avatar">R</div>
+                        <div>
+                            <div class="client-name">Rodrigo M.</div>
+                            <div class="client-vehicle">Proprietário de Porsche 911 GT3</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <span class="testimonial-demo-badge">Espaço de Demonstração</span>
+                    <div class="stars">
+                        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    </div>
+                    <p class="testimonial-text">“Profissionalismo impecável. O tratamento nos bancos de couro claro evitou manchas que me incomodavam há meses. Recomendo de olhos fechados.”</p>
+                    <div class="client-info">
+                        <div class="client-avatar">C</div>
+                        <div>
+                            <div class="client-name">Camila S.</div>
+                            <div class="client-vehicle">Proprietária de BMW M4 Competition</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <span class="testimonial-demo-badge">Espaço de Demonstração</span>
+                    <div class="stars">
+                        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    </div>
+                    <p class="testimonial-text">“A lavagem técnica detalhada e o atendimento direto pelo WhatsApp com fotos do passo a passo me deixaram totalmente seguro com a qualidade.”</p>
+                    <div class="client-info">
+                        <div class="client-avatar">F</div>
+                        <div>
+                            <div class="client-name">Fernando A.</div>
+                            <div class="client-vehicle">Proprietário de Mercedes-AMG C63</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section" id="duvidas">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Esclarecimentos</span>
+                <h2 class="section-title">Perguntas Frequentes</h2>
+                <p class="section-description">Tire suas principais dúvidas sobre procedimentos, prazos e cuidados com a estética do seu automóvel.</p>
+            </div>
+
+            <div class="faq-wrapper">
+                <div class="faq-item">
+                    <button class="faq-trigger" aria-expanded="false">
+                        <span>Qual a diferença entre polimento técnico e vitrificação?</span>
+                        <svg class="faq-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-answer">
+                        O polimento técnico é o processo corretivo: removemos defeitos, swirls e oxidações microscópicas do verniz para deixá-lo completamente liso e plano. A vitrificação (ceramic coating) é a etapa protetiva: aplicamos uma camada cerâmica ultrarresistente sobre o verniz nivelado para selar e manter o brilho intacto por anos.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-trigger" aria-expanded="false">
+                        <span>Quanto tempo o veículo precisa ficar na oficina?</span>
+                        <svg class="faq-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-answer">
+                        Uma lavagem detalhada exige de 4 a 6 horas. Pacotes completos com polimento técnico de múltiplos estágios e vitrificação demandam entre 2 e 3 dias úteis para respeitar os tempos de cura térmica das resinas e a calibração sob luzes de inspeção.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-trigger" aria-expanded="false">
+                        <span>A vitrificação protege contra pedras na estrada?</span>
+                        <svg class="faq-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-answer">
+                        A vitrificação protege contra micro-riscos de lavagem, dejetos de pássaros, chuva ácida, seiva de árvores e desbotamento solar. Para impactos mecânicos pesados de pedras de estrada em alta velocidade, recomendamos a aplicação complementar de película de proteção (PPF).
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-trigger" aria-expanded="false">
+                        <span>Como posso agendar ou solicitar um orçamento?</span>
+                        <svg class="faq-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-answer">
+                        Todo o nosso atendimento é feito diretamente pelo WhatsApp de forma rápida e humanizada. Basta clicar em qualquer botão do site, enviar o modelo do seu carro e o tipo de cuidado desejado. Se preferir, você também pode agendar uma visita presencial em nosso estúdio.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA FINAL DIRETO PARA WHATSAPP (SEM FORMULÁRIO) -->
+    <section class="cta-section" id="contato">
+        <div class="container">
+            <div class="cta-wrapper">
+                <span class="hero-tagline">Agendamento Exclusivo</span>
+                <h2 class="cta-title">Está na hora de elevar o cuidado com seu veículo.</h2>
+                <p class="cta-desc">Fale diretamente com nossa equipe de especialistas pelo WhatsApp, tire suas dúvidas e reserve a data do tratamento do seu carro.</p>
+                
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Desejo%20elevar%20o%20cuidado%20com%20meu%20carro%20e%20solicitar%20um%20or%C3%A7amento%20na%20Prime%20Detail." target="_blank" rel="noopener noreferrer" class="btn-luxury btn-luxury-solid" style="padding: 1.15rem 2.5rem; font-size: 0.95rem;">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86.173.086.275.071.376-.043.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.099.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.159.579 4.178 1.594 5.919l-1.602 5.86 6.052-1.587c1.7 1.01 3.682 1.808 6.008 1.808 6.627 0 12-5.373 12-12 0-6.627-5.373-12-12-12z"/>
+                    </svg>
+                    Solicitar Orçamento pelo WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col-about">
+                    <a href="#" class="logo" aria-label="Página inicial">
+                        <!-- Utilize a mesma logo do cabeçalho. -->
+                        <img src="logo.png" alt="Logo da empresa" class="brand-logo">
+                    </a>
+                    <p>Estúdio especializado em estética automotiva de alto rendimento. Proteção, espelhamento e conservação para quem busca padrão absoluto de acabamento.</p>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Navegação</h4>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Início</a></li>
+                        <li><a href="#servicos">Serviços Especializados</a></li>
+                        <li><a href="#resultados">Resultados (Antes e Depois)</a></li>
+                        <li><a href="#galeria">Galeria</a></li>
+                        <li><a href="#sobre">Nossa Filosofia</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Serviços</h4>
+                    <ul class="footer-links">
+                        <li><a href="#servicos">Polimento Técnico</a></li>
+                        <li><a href="#servicos">Vitrificação Cerâmica</a></li>
+                        <li><a href="#servicos">Higienização Profunda</a></li>
+                        <li><a href="#servicos">Tratamento de Couros</a></li>
+                        <li><a href="#servicos">Lavagem Detalhada</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Atendimento</h4>
+                    <div class="footer-contact-info">
+                        <div class="footer-contact-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            <span>Av. Europa, 1420 - Jardins, São Paulo - SP (Demonstração)</span>
+                        </div>
+                        <div class="footer-contact-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                            <span>Segunda a Sexta: 08h às 18h<br>Sábados: com agendamento</span>
+                        </div>
+                        <div class="footer-contact-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">@primedetail.estetica</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div>&copy; <span id="year"></span> Prime Detail Estética Automotiva. Todos os direitos reservados.</div>
+                <div>Desenvolvido com padrão de precisão digital. Fotografias e depoimentos identificados para fins demonstrativos.</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÃO FLUTUANTE WHATSAPP -->
+    <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Prime%20Detail%20e%20gostaria%20de%20um%20atendimento." target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Fale conosco via WhatsApp">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+        </svg>
+    </a>
+
+    <!-- SCRIPTS INTERATIVOS -->
+    <script>
+        // Ano automático do copyright
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Header Background ao rolar
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 40) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Menu Mobile
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('open');
+        });
+
+        function closeMenu() {
+            navMenu.classList.remove('open');
+        }
+
+        // COMPARADOR ANTES E DEPOIS INTERATIVO
+        const sliderContainer = document.getElementById('beforeAfterSlider');
+        const afterImg = document.getElementById('afterImage');
+        const sliderHandle = document.getElementById('sliderHandle');
+        let isDragging = false;
+
+        function updateSlider(xPos) {
+            const rect = sliderContainer.getBoundingClientRect();
+            let position = ((xPos - rect.left) / rect.width) * 100;
+            
+            if (position < 0) position = 0;
+            if (position > 100) position = 100;
+
+            afterImg.style.clipPath = `polygon(0 0, ${position}% 0, ${position}% 100%, 0 100%)`;
+            sliderHandle.style.left = `${position}%`;
+        }
+
+        sliderContainer.addEventListener('mousedown', () => isDragging = true);
+        window.addEventListener('mouseup', () => isDragging = false);
+        window.addEventListener('mousemove', (e) => {
+            if (!isDragging) return;
+            updateSlider(e.clientX);
+        });
+
+        // Touch support para Mobile
+        sliderContainer.addEventListener('touchstart', () => isDragging = true);
+        window.addEventListener('touchend', () => isDragging = false);
+        window.addEventListener('touchmove', (e) => {
+            if (!isDragging) return;
+            updateSlider(e.touches[0].clientX);
+        });
+
+        // FAQ Acordeão Suave
+        const faqTriggers = document.querySelectorAll('.faq-trigger');
+        faqTriggers.forEach(trigger => {
+            trigger.addEventListener('click', () => {
+                const item = trigger.parentElement;
+                const isActive = item.classList.contains('active');
+                
+                // Fecha outros
+                document.querySelectorAll('.faq-item').forEach(otherItem => {
+                    otherItem.classList.remove('active');
+                    otherItem.querySelector('.faq-trigger').setAttribute('aria-expanded', 'false');
+                });
+
+                if (!isActive) {
+                    item.classList.add('active');
+                    trigger.setAttribute('aria-expanded', 'true');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
