@@ -1,0 +1,1647 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/webp" href="images/favicon.webp">
+    <meta name="description" content="Guilherme Segatto — Desenvolvimento de sites e landing pages modernas, estratégicas e personalizadas para empresas que desejam crescer no digital.">
+
+    <meta name="theme-color" content="#090910">
+
+    <title>Guilherme Segatto | Web Design & Desenvolvimento</title>
+
+    <link rel="icon" type="image/jpeg" href="images/favicon.jpeg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        :root {
+            --bg: #090910;
+            --bg2: #10101a;
+            --card: #151521;
+            --purple: #9471ff;
+            --purple-light: #b39aff;
+            --white: #f7f7fb;
+            --muted: #9694a8;
+            --border: rgba(255,255,255,.09);
+            --container: 1240px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--white);
+            font-family: 'DM Sans', sans-serif;
+            overflow-x: hidden;
+        }
+
+        body.menu-open {
+            overflow: hidden;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        button {
+            font: inherit;
+        }
+
+        .container {
+            width: min(var(--container), 90%);
+            margin: auto;
+        }
+
+        .section {
+            padding: 120px 0;
+        }
+
+        .eyebrow {
+            color: var(--purple-light);
+            font-size: .76rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .eyebrow::before {
+            content: "";
+            width: 25px;
+            height: 1px;
+            background: var(--purple);
+        }
+
+        .section-heading {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: clamp(2.2rem, 5vw, 3.8rem);
+            letter-spacing: -2px;
+            line-height: 1.12;
+            max-width: 750px;
+            margin-top: 22px;
+        }
+
+        .section-description {
+            color: var(--muted);
+            max-width: 600px;
+            line-height: 1.8;
+            margin-top: 20px;
+        }
+
+        .gradient-text {
+            background: linear-gradient(110deg, #b39aff, #9471ff, #e1d7ff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 15px 24px;
+            border-radius: 7px;
+            font-size: .88rem;
+            font-weight: 700;
+            transition: .3s;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background: var(--purple);
+            color: white;
+            box-shadow: 0 8px 30px rgba(148,113,255,.18);
+        }
+
+        .btn-primary:hover {
+            background: #a88bff;
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(148,113,255,.3);
+        }
+
+        .btn-outline {
+            border: 1px solid var(--border);
+            color: white;
+        }
+
+        .btn-outline:hover {
+            border-color: var(--purple);
+            background: rgba(148,113,255,.08);
+        }
+
+        /* HEADER */
+
+        header {
+            height: 82px;
+            position: fixed;
+            inset: 0 0 auto;
+            z-index: 1000;
+            background: rgba(9,9,16,.83);
+            backdrop-filter: blur(18px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .header-inner {
+            width: min(var(--container), 90%);
+            height: 100%;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 700;
+            font-size: 1.2rem;
+            letter-spacing: -.8px;
+        }
+
+        .logo span {
+            color: var(--purple-light);
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 34px;
+        }
+
+        nav a {
+            font-size: .84rem;
+            color: var(--muted);
+            transition: .3s;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        .header-cta {
+            padding: 11px 19px;
+            font-size: .8rem;
+        }
+
+        .menu-toggle {
+            display: none;
+            border: 0;
+            background: none;
+            color: white;
+            font-size: 1.4rem;
+            cursor: pointer;
+        }
+
+        /* HERO */
+
+        .hero {
+            min-height: 780px;
+            height: 100vh;
+            max-height: 1050px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            isolation: isolate;
+        }
+
+        .hero-image {
+            position: absolute;
+            inset: 0;
+            z-index: -2;
+            background-image:
+                url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=2200&q=90');
+            background-size: cover;
+            background-position: center;
+            filter: saturate(.65);
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: -1;
+            background:
+                linear-gradient(90deg, rgba(9,9,16,.98) 0%, rgba(9,9,16,.88) 43%, rgba(9,9,16,.38) 100%),
+                linear-gradient(0deg, var(--bg) 0%, transparent 35%);
+        }
+
+        .hero-content {
+            width: min(var(--container), 90%);
+            margin: 80px auto 0;
+            position: relative;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 9px 15px;
+            background: rgba(148,113,255,.12);
+            border: 1px solid rgba(179,154,255,.25);
+            border-radius: 50px;
+            font-size: .75rem;
+            color: #d7caff;
+            margin-bottom: 30px;
+        }
+
+        .status-dot {
+            width: 7px;
+            height: 7px;
+            background: #73dc9c;
+            border-radius: 50%;
+            box-shadow: 0 0 12px #73dc9c;
+        }
+
+        .hero h1 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: clamp(3rem, 7.5vw, 6.4rem);
+            letter-spacing: -5px;
+            line-height: 1.04;
+            max-width: 900px;
+        }
+
+        .hero h1 span {
+            display: block;
+        }
+
+        .hero-description {
+            max-width: 550px;
+            color: #c1bfce;
+            font-size: 1.05rem;
+            line-height: 1.85;
+            margin: 28px 0 35px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .hero-bottom {
+            position: absolute;
+            bottom: 45px;
+            left: 5%;
+            right: 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: rgba(255,255,255,.5);
+            font-size: .72rem;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .scroll-indicator {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .scroll-line {
+            width: 45px;
+            height: 1px;
+            background: var(--purple);
+        }
+
+        /* STRIP */
+
+        .tech-strip {
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            background: var(--bg2);
+            padding: 28px 0;
+        }
+
+        .tech-inner {
+            width: min(var(--container), 90%);
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .tech-label {
+            color: var(--muted);
+            font-size: .75rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .tech-item {
+            color: #c3c1d0;
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: .9rem;
+            font-weight: 600;
+        }
+
+        /* SERVICES */
+
+        .services {
+            background: var(--bg);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin-top: 55px;
+        }
+
+        .service-card {
+            padding: 38px 30px;
+            background: linear-gradient(145deg, #171725, #10101a);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            min-height: 300px;
+            transition: .35s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::after {
+            content: "";
+            position: absolute;
+            width: 150px;
+            height: 150px;
+            background: var(--purple);
+            filter: blur(100px);
+            opacity: 0;
+            right: -50px;
+            bottom: -70px;
+            transition: .4s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-7px);
+            border-color: rgba(148,113,255,.5);
+        }
+
+        .service-card:hover::after {
+            opacity: .25;
+        }
+
+        .service-icon {
+            width: 52px;
+            height: 52px;
+            display: grid;
+            place-items: center;
+            border-radius: 10px;
+            color: var(--purple-light);
+            background: rgba(148,113,255,.12);
+            font-size: 1.3rem;
+            margin-bottom: 35px;
+        }
+
+        .service-card h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.35rem;
+            margin-bottom: 14px;
+        }
+
+        .service-card p {
+            color: var(--muted);
+            font-size: .9rem;
+            line-height: 1.8;
+        }
+
+        .service-number {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            color: rgba(255,255,255,.16);
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        /* PROJECTS */
+
+        .projects {
+            background: var(--bg2);
+        }
+
+        .projects-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+            gap: 30px;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 35px;
+            margin-top: 55px;
+        }
+
+        .project-card {
+            min-width: 0;
+        }
+
+        .project-image {
+            display: block;
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+            aspect-ratio: 1.38 / 1;
+            background: #20202e;
+            border: 1px solid var(--border);
+        }
+
+        .project-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: .7s;
+        }
+
+        .project-card:hover .project-image img {
+            transform: scale(1.05);
+        }
+
+        .project-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(0deg, rgba(0,0,0,.65), transparent 50%);
+            display: flex;
+            align-items: end;
+            justify-content: space-between;
+            padding: 25px;
+            opacity: .9;
+        }
+
+        .project-open {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            background: var(--purple);
+            color: white;
+            font-size: 1rem;
+            transition: .3s;
+        }
+
+        .project-card:hover .project-open {
+            transform: rotate(-45deg);
+        }
+
+        .project-info {
+            padding-top: 23px;
+        }
+
+        .project-category {
+            color: var(--purple-light);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: .68rem;
+            font-weight: 700;
+        }
+
+        .project-info h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.7rem;
+            margin: 10px 0;
+        }
+
+        .project-info p {
+            color: var(--muted);
+            font-size: .9rem;
+            line-height: 1.7;
+            max-width: 500px;
+        }
+
+        .project-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--purple-light);
+            margin-top: 17px;
+            font-size: .85rem;
+            font-weight: 700;
+        }
+
+        .project-link:hover {
+            color: white;
+        }
+
+        /* ABOUT */
+
+        .about {
+            background: var(--bg);
+            overflow: hidden;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: .9fr 1.1fr;
+            gap: 100px;
+            align-items: center;
+        }
+
+        .about-photo {
+            position: relative;
+            max-width: 440px;
+            width: 100%;
+        }
+
+        .about-photo::before {
+            content: "";
+            position: absolute;
+            inset: 20px -20px -20px 20px;
+            border: 1px solid var(--purple);
+            border-radius: 12px;
+            opacity: .65;
+        }
+
+        .about-photo img {
+            width: 100%;
+            height: 530px;
+            object-fit: cover;
+            object-position: center;
+            border-radius: 12px;
+            position: relative;
+            z-index: 1;
+            background: var(--card);
+        }
+
+        .about-photo-label {
+            position: absolute;
+            bottom: 25px;
+            left: -25px;
+            z-index: 2;
+            padding: 15px 20px;
+            border-radius: 8px;
+            background: var(--purple);
+            font-size: .8rem;
+            font-weight: 700;
+        }
+
+        .about-content .section-heading {
+            font-size: clamp(2.2rem, 4vw, 3.4rem);
+        }
+
+        .about-content p {
+            color: var(--muted);
+            line-height: 1.9;
+            margin-top: 20px;
+        }
+
+        .about-signature {
+            margin-top: 30px;
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.2rem;
+            color: var(--purple-light);
+            font-weight: 600;
+        }
+
+        /* PROCESS */
+
+        .process {
+            background: var(--bg2);
+        }
+
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            margin-top: 55px;
+        }
+
+        .process-item {
+            border-top: 1px solid rgba(148,113,255,.5);
+            padding-top: 25px;
+        }
+
+        .process-item span {
+            color: var(--purple-light);
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: .85rem;
+        }
+
+        .process-item h3 {
+            margin: 22px 0 12px;
+            font-size: 1.2rem;
+        }
+
+        .process-item p {
+            color: var(--muted);
+            font-size: .85rem;
+            line-height: 1.8;
+        }
+
+        /* CTA */
+
+        .contact {
+            padding: 130px 0;
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+            background:
+                radial-gradient(ellipse at 50% 100%, rgba(148,113,255,.2), transparent 55%),
+                var(--bg);
+        }
+
+        .contact::before {
+            content: "";
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            background: rgba(148,113,255,.12);
+            filter: blur(120px);
+            top: 20%;
+            left: 50%;
+            transform: translateX(-50%);
+            pointer-events: none;
+        }
+
+        .contact-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .contact h2 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: clamp(2.7rem, 6vw, 5rem);
+            line-height: 1.08;
+            letter-spacing: -3px;
+            max-width: 850px;
+            margin: 25px auto;
+        }
+
+        .contact p {
+            color: var(--muted);
+            margin: 0 auto 35px;
+            max-width: 520px;
+            line-height: 1.8;
+        }
+
+        /* FOOTER */
+
+        footer {
+            padding: 45px 0;
+            border-top: 1px solid var(--border);
+            background: #07070d;
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .footer-brand p {
+            color: var(--muted);
+            font-size: .8rem;
+            margin-top: 8px;
+        }
+
+        .socials {
+            display: flex;
+            gap: 12px;
+        }
+
+        .socials a {
+            width: 43px;
+            height: 43px;
+            border: 1px solid var(--border);
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            color: #c5c3d0;
+            transition: .3s;
+        }
+
+        .socials a:hover {
+            color: white;
+            background: var(--purple);
+            border-color: var(--purple);
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            margin-top: 35px;
+            padding-top: 22px;
+            border-top: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            color: #777587;
+            font-size: .75rem;
+            gap: 15px;
+        }
+
+        /* WHATSAPP */
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            background: #25D366;
+            color: white;
+            display: grid;
+            place-items: center;
+            z-index: 900;
+            font-size: 1.65rem;
+            box-shadow: 0 5px 25px rgba(37,211,102,.3);
+            transition: .3s;
+        }
+
+        .whatsapp-float:hover {
+            transform: translateY(-5px) scale(1.05);
+        }
+
+        /* ANIMATIONS */
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(25px);
+            transition: opacity .8s ease, transform .8s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 900px) {
+            .about-grid {
+                gap: 55px;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .process-grid {
+                grid-template-columns: 1fr 1fr;
+                row-gap: 35px;
+            }
+
+            nav {
+                gap: 18px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            header {
+                height: 72px;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            nav {
+                position: fixed;
+                top: 72px;
+                left: 0;
+                right: 0;
+                height: calc(100dvh - 72px);
+                background: #0c0c14;
+                padding: 40px 7%;
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 28px;
+                transform: translateX(100%);
+                transition: .35s;
+            }
+
+            nav.active {
+                transform: translateX(0);
+            }
+
+            nav a {
+                font-size: 1.1rem;
+            }
+
+            .hero {
+                min-height: 760px;
+                height: 100svh;
+            }
+
+            .hero::before {
+                background:
+                    linear-gradient(90deg, rgba(9,9,16,.94), rgba(9,9,16,.6)),
+                    linear-gradient(0deg, var(--bg), transparent 60%);
+            }
+
+            .hero h1 {
+                font-size: clamp(3rem, 12vw, 5rem);
+                letter-spacing: -3px;
+            }
+
+            .hero-description {
+                font-size: .95rem;
+            }
+
+            .hero-bottom {
+                bottom: 25px;
+                font-size: .6rem;
+            }
+
+            .section {
+                padding: 85px 0;
+            }
+
+            .services-grid,
+            .projects-grid,
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .services-grid {
+                gap: 15px;
+            }
+
+            .service-card {
+                min-height: 260px;
+            }
+
+            .projects-header {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            .about-grid {
+                gap: 60px;
+            }
+
+            .about-photo {
+                max-width: 400px;
+                margin: auto;
+            }
+
+            .about-photo img {
+                height: 460px;
+            }
+
+            .process-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .footer-inner {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-actions {
+                flex-direction: column;
+                align-items: stretch;
+                max-width: 300px;
+            }
+
+            .hero-actions .btn {
+                width: 100%;
+            }
+
+            .hero h1 {
+                font-size: 3rem;
+            }
+
+            .hero-bottom .location {
+                display: none;
+            }
+
+            .process-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact h2 {
+                letter-spacing: -2px;
+            }
+
+            .whatsapp-float {
+                width: 53px;
+                height: 53px;
+                right: 18px;
+                bottom: 18px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                scroll-behavior: auto !important;
+                animation-duration: .01ms !important;
+                transition-duration: .01ms !important;
+            }
+        }
+
+        .logo img {
+            width: 150px;
+            height: 45px;
+            object-fit: contain;
+            display: block;
+}
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="header-inner">
+
+        <a href="#inicio" class="logo" aria-label="Dra. Daniela Lima | Oftalmologista — página inicial">
+                <!-- Substitua logo.png pela logo oficial da clínica. -->
+                <img src="images/segatto.webp" alt="Dra. Daniela Lima | Oftalmologista" class="brand-logo">
+            </a>
+
+        <nav id="mainNav">
+            <a href="#inicio">Início</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#sobre">Sobre mim</a>
+            <a href="#contato">Contato</a>
+
+            <a href="https://wa.me/5511977168313"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn btn-primary header-cta">
+                Vamos conversar <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+        </nav>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="mainNav">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </div>
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero" id="inicio">
+
+    <div class="hero-image"></div>
+
+    <div class="hero-content">
+
+        <div class="hero-badge">
+            <span class="status-dot"></span>
+            Desenvolvimento web e experiências digitais
+        </div>
+
+        <h1>
+            Seu negócio merece uma presença
+            <span class="gradient-text">extraordinária.</span>
+        </h1>
+
+        <p class="hero-description">
+            Desenvolvo sites e landing pages que unem design,
+            estratégia e tecnologia para transformar a presença
+            digital de empresas e profissionais.
+        </p>
+
+        <div class="hero-actions">
+
+            <a href="#projetos" class="btn btn-primary">
+                Explorar projetos
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <a href="#contato" class="btn btn-outline">
+                Iniciar um projeto
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="hero-bottom">
+
+        <span>Web design & development</span>
+
+        <div class="scroll-indicator">
+            <span>Role para explorar</span>
+            <span class="scroll-line"></span>
+        </div>
+
+        <span class="location">Brasil · São Paulo</span>
+
+    </div>
+
+</section>
+
+
+<!-- TECNOLOGIAS -->
+
+<div class="tech-strip">
+
+    <div class="tech-inner">
+
+        <span class="tech-label">Tecnologias e ferramentas</span>
+
+        <span class="tech-item">HTML5</span>
+        <span class="tech-item">CSS3</span>
+        <span class="tech-item">JavaScript</span>
+        <span class="tech-item">Vue.js</span>
+        <span class="tech-item">Figma</span>
+        <span class="tech-item">Git & GitHub</span>
+
+    </div>
+
+</div>
+
+
+<!-- SERVIÇOS -->
+
+<section class="section services" id="servicos">
+
+    <div class="container">
+
+        <span class="eyebrow">O que eu faço</span>
+
+        <h2 class="section-heading">
+            Design que impressiona.
+            <span class="gradient-text">Experiências que conectam.</span>
+        </h2>
+
+        <p class="section-description">
+            Cada negócio tem uma identidade e objetivos diferentes.
+            Por isso, desenvolvo soluções digitais pensadas para
+            valorizar sua marca e facilitar a conexão com seus clientes.
+        </p>
+
+        <div class="services-grid">
+
+            <article class="service-card reveal">
+
+                <span class="service-number">01</span>
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-window-maximize"></i>
+                </div>
+
+                <h3>Landing Pages</h3>
+
+                <p>
+                    Páginas estratégicas, visualmente marcantes e
+                    estruturadas para apresentar seus serviços,
+                    destacar seus diferenciais e gerar oportunidades.
+                </p>
+
+            </article>
+
+
+            <article class="service-card reveal">
+
+                <span class="service-number">02</span>
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-desktop"></i>
+                </div>
+
+                <h3>Sites institucionais</h3>
+
+                <p>
+                    Uma presença digital profissional para apresentar
+                    sua empresa, transmitir credibilidade e facilitar
+                    o relacionamento com seus clientes.
+                </p>
+
+            </article>
+
+
+            <article class="service-card reveal">
+
+                <span class="service-number">03</span>
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                </div>
+
+                <h3>Redesign de sites</h3>
+
+                <p>
+                    Modernização de sites existentes com uma nova
+                    identidade visual, melhor organização e
+                    experiência de navegação.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJETOS -->
+
+<section class="section projects" id="projetos">
+
+    <div class="container">
+
+        <div class="projects-header">
+
+            <div>
+
+                <span class="eyebrow">Portfólio selecionado</span>
+
+                <h2 class="section-heading">
+                    Projetos que dão vida
+                    <span class="gradient-text"><br>às ideias.</span>
+                </h2>
+
+                <p class="section-description">
+                    Conheça alguns projetos desenvolvidos,
+                    explorando diferentes segmentos e identidades visuais.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="projects-grid">
+
+            <!-- PROJETO 1 -->
+
+            <article class="project-card reveal">
+
+                <a href="https://americanrenewcar.vercel.app/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="project-image">
+
+                    <img
+                        src="images/americanport.png"
+                        alt="Prévia do projeto American Renew Car"
+                        loading="lazy">
+
+                    <div class="project-overlay">
+
+                        <span class="project-category">
+                            Estética automotiva
+                        </span>
+
+                        <span class="project-open">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </span>
+
+                    </div>
+
+                </a>
+
+                <div class="project-info">
+
+                    <span class="project-category">Projeto 01 · Automotivo</span>
+
+                    <h3>American Renew Car</h3>
+
+                    <p>
+                        Uma experiência digital desenvolvida para
+                        valorizar os serviços automotivos, apresentar
+                        os diferenciais da empresa e facilitar o contato
+                        com potenciais clientes.
+                    </p>
+
+                    <a href="https://americanrenewcar.vercel.app/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        Visualizar projeto
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROJETO 2 -->
+
+            <article class="project-card reveal">
+
+                <a href="https://oftalmologista-livid.vercel.app/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="project-image">
+
+                    <img
+                        src="images/oftalmoport.png"
+                        alt="Prévia do projeto Dra. Daniela Lima"
+                        loading="lazy">
+
+                    <div class="project-overlay">
+
+                        <span class="project-category">
+                            Saúde e oftalmologia
+                        </span>
+
+                        <span class="project-open">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </span>
+
+                    </div>
+
+                </a>
+
+                <div class="project-info">
+
+                    <span class="project-category">Projeto 02 · Saúde</span>
+
+                    <h3>Dra. Daniela Lima</h3>
+
+                    <p>
+                        Uma apresentação profissional com identidade
+                        visual elegante, informações sobre especialidades
+                        e uma experiência pensada para facilitar o
+                        agendamento de consultas.
+                    </p>
+
+                    <a href="https://oftalmologista-livid.vercel.app/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        Visualizar projeto
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SOBRE MIM -->
+
+<section class="section about" id="sobre">
+
+    <div class="container">
+
+        <div class="about-grid">
+
+            <div class="about-photo reveal">
+
+                <!-- SUBSTITUA PELA SUA FOTO -->
+
+                <img
+                    src="images/guilherme.jpg"
+                    alt="Fotografia de Guilherme Segatto"
+                    loading="lazy">
+
+                <div class="about-photo-label">
+                    Guilherme Segatto · Desenvolvedor
+                </div>
+
+            </div>
+
+
+            <div class="about-content reveal">
+
+                <span class="eyebrow">Um pouco sobre mim</span>
+
+                <h2 class="section-heading">
+                    Tecnologia, criatividade
+                    e atenção a cada
+                    <span class="gradient-text">detalhe.</span>
+                </h2>
+
+                <p>
+                    Sou Guilherme Segatto e tenho interesse em
+                    tecnologia, desenvolvimento web e criação de
+                    experiências digitais.
+                </p>
+
+                <p>
+                    Meu trabalho consiste em transformar ideias
+                    em sites modernos, funcionais e personalizados,
+                    sempre buscando unir estética, organização
+                    e uma boa experiência para quem navega.
+                </p>
+
+                <p>
+                    Acredito que um site vai muito além de sua
+                    aparência: ele representa a identidade de uma
+                    empresa e pode ser uma importante ferramenta
+                    para conquistar novas oportunidades.
+                </p>
+
+                <div class="about-signature">
+                    Guilherme Segatto.
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROCESSO -->
+
+<section class="section process">
+
+    <div class="container">
+
+        <span class="eyebrow">Como funciona</span>
+
+        <h2 class="section-heading">
+            Do primeiro contato
+            <span class="gradient-text"><br>ao resultado final.</span>
+        </h2>
+
+        <p class="section-description">
+            Um processo organizado, com atenção às necessidades
+            do seu negócio em cada etapa do desenvolvimento.
+        </p>
+
+
+        <div class="process-grid">
+
+            <div class="process-item reveal">
+
+                <span>01 / CONVERSA</span>
+
+                <h3>Entendimento</h3>
+
+                <p>
+                    Conheço sua empresa, seus objetivos e o que
+                    você deseja transmitir aos seus clientes.
+                </p>
+
+            </div>
+
+
+            <div class="process-item reveal">
+
+                <span>02 / PLANEJAMENTO</span>
+
+                <h3>Estratégia e design</h3>
+
+                <p>
+                    Defino a estrutura, a identidade visual
+                    e a organização das informações.
+                </p>
+
+            </div>
+
+
+            <div class="process-item reveal">
+
+                <span>03 / DESENVOLVIMENTO</span>
+
+                <h3>Construção</h3>
+
+                <p>
+                    Transformo o planejamento em um site
+                    funcional, responsivo e personalizado.
+                </p>
+
+            </div>
+
+
+            <div class="process-item reveal">
+
+                <span>04 / ENTREGA</span>
+
+                <h3>Publicação</h3>
+
+                <p>
+                    Após os ajustes e a aprovação, o projeto
+                    é preparado para entrar no ar.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTATO -->
+
+<section class="contact" id="contato">
+
+    <div class="container contact-content">
+
+        <span class="eyebrow">Vamos criar algo incrível?</span>
+
+        <h2>
+            Sua empresa merece
+            uma presença digital
+            <span class="gradient-text">à altura.</span>
+        </h2>
+
+        <p>
+            Tem um projeto em mente ou deseja modernizar o site
+            da sua empresa? Vamos conversar e descobrir como
+            posso ajudar.
+        </p>
+
+        <a href="https://wa.me/5511977168313"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn btn-primary">
+
+            Solicitar orçamento
+            <i class="fa-brands fa-whatsapp"></i>
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="container">
+
+        <div class="footer-inner">
+
+            <div class="footer-brand">
+
+                <a href="#inicio" class="logo" aria-label="Dra. Daniela Lima | Oftalmologista — página inicial">
+                <!-- Substitua logo.png pela logo oficial da clínica. -->
+                <img src="images/segatto.webp" alt="Dra. Daniela Lima | Oftalmologista" class="brand-logo">
+                </a>
+
+                <p>
+                    Desenvolvimento web e experiências digitais.
+                </p>
+
+            </div>
+
+
+            <div class="socials">
+
+                <a href="https://instagram.com/guillherme.segatto"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="https://wa.me/5511977168313"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>
+                © <span id="year"></span> Guilherme Segatto.
+                Todos os direitos reservados.
+            </span>
+
+            <span>
+                Desenvolvido com dedicação.
+            </span>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- WHATSAPP FLUTUANTE -->
+
+<a href="https://wa.me/5511977168313"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Entre em contato pelo WhatsApp">
+
+    <i class="fa-brands fa-whatsapp"></i>
+
+</a>
+
+
+<script>
+
+    // Ano automático
+
+    document.getElementById('year').textContent =
+        new Date().getFullYear();
+
+
+    // Menu mobile
+
+    const menuToggle = document.getElementById('menuToggle');
+    const mainNav = document.getElementById('mainNav');
+
+    function closeMenu() {
+        mainNav.classList.remove('active');
+        document.body.classList.remove('menu-open');
+
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.setAttribute('aria-label', 'Abrir menu');
+
+        menuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+    }
+
+    menuToggle.addEventListener('click', () => {
+
+        const isOpen = mainNav.classList.toggle('active');
+
+        document.body.classList.toggle('menu-open', isOpen);
+
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+        menuToggle.setAttribute(
+            'aria-label',
+            isOpen ? 'Fechar menu' : 'Abrir menu'
+        );
+
+        menuToggle.innerHTML = isOpen
+            ? '<i class="fa-solid fa-xmark"></i>'
+            : '<i class="fa-solid fa-bars"></i>';
+
+    });
+
+    mainNav.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', closeMenu);
+    });
+
+
+    // Animações de entrada
+
+    const observer = new IntersectionObserver((entries) => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+                entry.target.classList.add('visible');
+
+                observer.unobserve(entry.target);
+
+            }
+
+        });
+
+    }, {
+        threshold: 0.12
+    });
+
+    document.querySelectorAll('.reveal').forEach(element => {
+        observer.observe(element);
+    });
+
+</script>
+
+</body>
+</html>
