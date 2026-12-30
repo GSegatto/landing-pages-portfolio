@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prime Detail | Estética Automotiva de Alto Padrão</title>
+    <title>American Renew Car | Est&eacute;tica Automotiva</title>
     <meta name="description" content="Estética automotiva especializada em proteção, vitrificação de pintura e detalhamento minucioso para veículos premium e superesportivos.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -303,7 +303,28 @@ footer{padding:76px 0 24px;background:#151819;color:#fff}
  .gallery-caption h4{font-size:14px}
 }
 
-    </style>
+
+.cta-layout{display:grid;grid-template-columns: 1fr 1fr;align-items: center;gap: 4rem;}
+.cta-wrapper{text-align: left;}
+.cta-map{width: 100%;height: 380px;overflow: hidden;border-radius: 12px;border: 1px solid rgba(255, 255, 255, 0.12);box-shadow: 0 15px 40px rgba(0, 0, 0, 0.18);}
+.cta-map iframe {width: 100%;height: 100%;display: block;border: 0;}
+
+/* Responsividade */
+@media(max-width: 768px){
+ .cta-layout{grid-template-columns: 1fr;gap: 2.5rem;}
+ .cta-wrapper{text-align: center;}    
+ .cta-map{height: 300px;}
+}
+
+/* Botão de fechar do menu mobile */
+.mobile-menu-header{display: none;}
+.menu-close{width: 42px;height: 42px;display: grid;place-items: center;border: 1px solid rgba(255,255,255,.2);background: transparent;color: #fff;font-size: 30px;font-weight: 300;line-height: 1;cursor: pointer;transition: background .25s, border-color .25s;}
+.menu-close:hover{background: rgba(255,255,255,.1);border-color: rgba(255,255,255,.5);}
+
+@media (max-width: 760px){
+    .mobile-menu-header {display: flex;align-items: center;justify-content: space-between;padding-bottom: 20px;margin-bottom: 8px;border-bottom: 1px solid rgba(255,255,255,.15);color: rgba(255,255,255,.55);font-size: 10px;font-weight: 700;letter-spacing: .18em;}}
+</style>
+
 </head>
 <body>
 
@@ -315,7 +336,16 @@ footer{padding:76px 0 24px;background:#151819;color:#fff}
                 <img src="images/american/logo.png" alt="Logo da empresa" class="brand-logo">
             </a>
 
+            
             <ul class="nav-menu" id="navMenu">
+                <li class="mobile-menu-header">
+                    <span>MENU</span>
+                    <button class="menu-close" id="menuClose"
+                            aria-label="Fechar menu de navegação">
+                        &times;
+                    </button>
+                </li>
+
                 <li><a href="#hero" class="nav-link" onclick="closeMenu()">Início</a></li>
                 <li><a href="#servicos" class="nav-link" onclick="closeMenu()">Serviços</a></li>
                 <li><a href="#resultados" class="nav-link" onclick="closeMenu()">Resultados</a></li>
@@ -323,6 +353,7 @@ footer{padding:76px 0 24px;background:#151819;color:#fff}
                 <li><a href="#sobre" class="nav-link" onclick="closeMenu()">Sobre</a></li>
                 <li><a href="#duvidas" class="nav-link" onclick="closeMenu()">FAQ</a></li>
             </ul>
+
 
             <div class="header-actions">
                 <a href="https://wa.me/5511947417333?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20personalizado%20para%20o%20meu%20ve%C3%ADculo." target="_blank" rel="noopener noreferrer" class="btn-luxury">
@@ -908,22 +939,54 @@ footer{padding:76px 0 24px;background:#151819;color:#fff}
     </section>
 
     <!-- CTA FINAL DIRETO PARA WHATSAPP (SEM FORMULÁRIO) -->
+    
     <section class="cta-section" id="contato">
         <div class="container">
-            <div class="cta-wrapper">
-                <span class="hero-tagline">Agendamento Exclusivo</span>
-                <h2 class="cta-title">Está na hora de elevar o cuidado com seu veículo.</h2>
-                <p class="cta-desc">Fale diretamente com nossa equipe de especialistas pelo WhatsApp, tire suas dúvidas e reserve a data do tratamento do seu carro.</p>
-                
-                <a href="https://wa.me/5511947417333?text=Ol%C3%A1!%20Desejo%20elevar%20o%20cuidado%20com%20meu%20carro%20e%20solicitar%20um%20or%C3%A7amento%20na%20American%20Renew%20Car." target="_blank" rel="noopener noreferrer" class="btn-luxury btn-luxury-solid" style="padding: 1.15rem 2.5rem; font-size: 0.95rem;">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86.173.086.275.071.376-.043.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.099.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.159.579 4.178 1.594 5.919l-1.602 5.86 6.052-1.587c1.7 1.01 3.682 1.808 6.008 1.808 6.627 0 12-5.373 12-12 0-6.627-5.373-12-12-12z"/>
-                    </svg>
-                    Solicitar Orçamento pelo WhatsApp
-                </a>
+            <div class="cta-layout">
+
+                <div class="cta-wrapper">
+                    <span class="hero-tagline">Agendamento Exclusivo</span>
+
+                    <h2 class="cta-title">
+                        Está na hora de elevar o cuidado com seu veículo.
+                    </h2>
+
+                    <p class="cta-desc">
+                        Fale diretamente com nossa equipe de especialistas pelo WhatsApp,
+                        tire suas dúvidas e reserve a data do tratamento do seu carro.
+                    </p>
+
+                    <a href="https://wa.me/5511947417333?text=Ol%C3%A1!%20Desejo%20elevar%20o%20cuidado%20com%20meu%20carro%20e%20solicitar%20um%20or%C3%A7amento%20na%20American%20Renew%20Car."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-luxury btn-luxury-solid"
+                    style="padding: 1.15rem 2.5rem; font-size: 0.95rem;">
+
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86.173.086.275.071.376-.043.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.099.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.159.579 4.178 1.594 5.919l-1.602 5.86 6.052-1.587c1.7 1.01 3.682 1.808 6.008 1.808 6.627 0 12-5.373 12-12 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+
+                        Solicitar Orçamento pelo WhatsApp
+                    </a>
+                </div>
+
+                <div class="cta-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!4v1798628946787!6m8!1m7!1stDuTrRKa25Ybc3gAuLkhjw!2m2!1d-23.57396435634842!2d-46.65562465916323!3f322.4539984031459!4f-3.2324922518643007!5f1.4525673474310437"
+                        width="600"
+                        height="450"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        title="Localização da loja no Google Maps">
+                    </iframe>
+                </div>
+
             </div>
         </div>
     </section>
+
 
     <!-- FOOTER -->
     <footer>
@@ -1006,17 +1069,41 @@ footer{padding:76px 0 24px;background:#151819;color:#fff}
             }
         });
 
+        
         // Menu Mobile
         const menuToggle = document.getElementById('menuToggle');
         const navMenu = document.getElementById('navMenu');
+        const menuClose = document.getElementById('menuClose');
 
-        menuToggle.addEventListener('click', () => {
-            navMenu.classList.toggle('open');
-        });
+        function openMenu() {
+            navMenu.classList.add('open');
+            menuToggle.setAttribute('aria-expanded', 'true');
+            menuToggle.setAttribute('aria-label', 'Fechar menu de navegação');
+        }
 
         function closeMenu() {
             navMenu.classList.remove('open');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
         }
+
+        menuToggle.addEventListener('click', () => {
+            if (navMenu.classList.contains('open')) {
+                closeMenu();
+            } else {
+                openMenu();
+            }
+        });
+
+        menuClose.addEventListener('click', closeMenu);
+
+        // Fecha ao pressionar ESC
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape') {
+                closeMenu();
+            }
+        });
+
 
         // COMPARADOR ANTES E DEPOIS INTERATIVO
         const sliderContainer = document.getElementById('beforeAfterSlider');
