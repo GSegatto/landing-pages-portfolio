@@ -1,0 +1,1498 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/faviconn.png">
+    <title>Dra. Daniela Lima | Oftalmologista especialista em cirurgia de estrabismo</title>
+    <meta name="description" content="Realce sua beleza e valorize sua essência na Bella Derma. Tratamentos estéticos faciais e corporais personalizados em um ambiente sofisticado. Agende sua avaliação.">
+    <meta property="og:title" content="Bella Derma — Clínica de Estética Avançada">
+    <meta property="og:description" content="Realce sua beleza e valorize sua essência. Conheça nossos procedimentos e agende sua avaliação.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..400,100..1000;1,9..400,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <style>
+
+:root{
+ --cream:#F1F7FA;
+ --cream-deep:#E3EFF5;
+ --white:#FFFFFF;
+ --ink:#263746;
+ --muted:#657786;
+ --line:rgba(35,65,85,.15);
+ --rose:#347FA5;
+ --rose-deep:#245F82;
+ --sage:#A9D6E5;
+ --brown:#123B5D;
+ --serif:'Playfair Display',Georgia,serif;
+ --sans:'DM Sans',Arial,sans-serif;
+ --ease:cubic-bezier(.2,.7,.2,1);
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:95px}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+img{display:block;max-width:100%}
+button{font:inherit}
+.container{width:min(1220px,calc(100% - 64px));margin-inline:auto}
+::selection{background:#A9D6E5;color:var(--ink)}
+h1,h2,h3,h4,h5,h6,.serif{font-family:var(--serif);font-weight:500;color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;border:1px solid transparent;border-radius:2px;cursor:pointer;transition:background .25s,border-color .25s,color .25s,transform .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--brown);color:white}
+.btn-primary:hover{background:var(--rose-deep)}
+.btn-outline{background:transparent;border-color:rgba(89,72,63,.55);color:var(--brown)}
+.btn-outline:hover{background:var(--brown);border-color:var(--brown);color:white}
+.btn-gold{background:#347FA5;color:white}
+.btn-gold:hover{background:#245F82}
+
+/* Header: discreto, leve e funcional */
+header{position:fixed;z-index:1000;inset:0 0 auto;background:rgba(247,243,238,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(89,72,63,.1);transition:box-shadow .25s,background .25s}
+.header-container{height:88px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.logo{display:inline-flex;align-items:center;flex:none}
+.brand-logo{width:auto;height:48px;max-width:190px;object-fit:contain;object-position:left center}
+.nav-menu{display:flex;align-items:center;gap:clamp(18px,2.6vw,36px)}
+.nav-link{font-size:11px;font-weight:600;letter-spacing:.035em;color:#344F63;transition:color .2s}
+.nav-link:hover{color:var(--rose-deep)}
+.header-cta{display:inline-flex!important}
+.mobile-menu-btn{display:none;background:none;border:0;color:var(--brown);font-size:24px;cursor:pointer;padding:8px;line-height:1}
+
+/* =====================================================
+   HERO — IDENTIDADE AZUL SOFISTICADA
+===================================================== */
+
+.hero {
+    position: relative;
+    min-height: min(850px, 100svh);
+    padding: 150px 0 100px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: #123B5D;
+}
+
+.hero-bg-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 42%;
+    z-index: 0;
+    filter: none;
+    opacity: 1;
+}
+
+/* Camada escura azul sobre a fotografia */
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: rgba(10, 31, 49, 0.62);
+}
+
+.hero > .container {
+    position: relative;
+    z-index: 2;
+    width: min(1220px, calc(100% - 112px));
+    margin-inline: auto;
+    padding-inline: 12px;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(230px, .72fr);
+    gap: 4vw;
+    align-items: center;
+    width: 100%;
+}
+
+.hero-content {
+    max-width: 690px;
+    padding: 26px 30px 26px 0;
+}
+
+/* Subtítulo */
+.hero-content .section-subtitle {
+    color: #A9D6E5;
+    font-size: 12px;
+    letter-spacing: .16em;
+}
+
+/* Título */
+.hero-content h1 {
+    max-width: 650px;
+    color: #FFFFFF;
+    font-size: clamp(52px, 6.1vw, 82px);
+    line-height: 1.06;
+    letter-spacing: -.045em;
+    margin-bottom: 24px;
+}
+
+.hero-content h1 em {
+    color: #A9D6E5;
+    font-weight: 400;
+}
+
+/* Texto descritivo */
+.hero-content p {
+    max-width: 520px;
+    color: rgba(255, 255, 255, .88);
+    font-size: 17px;
+    line-height: 1.85;
+    margin-bottom: 32px;
+}
+
+/* Botões */
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.hero-content .btn-primary {
+    background: #347FA5;
+    color: #FFFFFF;
+    border-color: #347FA5;
+}
+
+.hero-content .btn-primary:hover {
+    background: #245F82;
+    border-color: #245F82;
+}
+
+.hero-content .btn-outline {
+    color: #FFFFFF;
+    border-color: rgba(255, 255, 255, .7);
+    background: transparent;
+}
+
+.hero-content .btn-outline:hover {
+    background: #FFFFFF;
+    color: #123B5D;
+    border-color: #FFFFFF;
+}
+
+.hero-grid > div:last-child {
+    min-height: 330px;
+    position: relative;
+}
+
+.hero-grid > div:last-child:before {
+    content: "";
+    position: absolute;
+    right: 4%;
+    top: 50%;
+    width: min(27vw, 330px);
+    aspect-ratio: 4 / 5;
+    transform: translateY(-45%);
+    border: 1px solid rgba(255, 255, 255, .35);
+    outline: 1px solid rgba(169, 214, 229, .25);
+    outline-offset: 12px;
+}
+
+/* Responsividade */
+@media (max-width: 1000px) {
+    .hero > .container {
+        width: calc(100% - 64px);
+    }
+
+    .hero-content {
+        padding-right: 18px;
+    }
+
+    .hero-grid {
+        grid-template-columns: minmax(0, 1fr) minmax(150px, .36fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        min-height: 720px;
+        padding: 128px 0 78px;
+    }
+
+    .hero-bg-image {
+        object-position: 62% center;
+    }
+
+    .hero > .container {
+        width: calc(100% - 48px);
+        padding-inline: 0;
+    }
+
+    .hero-grid {
+        display: block;
+    }
+
+    .hero-content {
+        max-width: 620px;
+        padding: 24px 8px 24px 0;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(48px, 8vw, 66px);
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .hero-grid > div:last-child {
+        display: none;
+    }
+}
+
+@media (max-width: 520px) {
+    .hero {
+        min-height: 690px;
+        padding: 118px 0 68px;
+    }
+
+    .hero > .container {
+        width: calc(100% - 40px);
+    }
+
+    .hero-content {
+        padding: 20px 2px 20px 0;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(43px, 11vw, 52px);
+        line-height: 1.08;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+        line-height: 1.75;
+    }
+
+    .hero-buttons {
+        align-items: stretch;
+        flex-direction: column;
+        max-width: 330px;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+}
+
+/* Cabeçalhos: alinhamento e escala próprios por seção */
+.section-header{max-width:760px;margin:0 auto 54px;text-align:center}
+.section-title{font-size:clamp(37px,4.5vw,58px);line-height:1.08;letter-spacing:-.035em;margin-bottom:15px}
+.section-desc{max-width:590px;margin-inline:auto;color:var(--muted);font-size:14px;line-height:1.85}
+
+/* Procedimentos: catálogo limpo, sem excesso de caixas */
+.procedures{padding:120px 0 130px;background:var(--white)}
+.procedures .section-header{max-width:700px}
+.procedures-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:46px 24px}
+.procedure-card{display:flex;flex-direction:column;background:transparent;border:0;border-radius:0;min-width:0;transition:transform .3s var(--ease)}
+.procedure-card:hover{transform:translateY(-4px);box-shadow:none}
+.procedure-img-wrapper{aspect-ratio:5/4;overflow:hidden;background:var(--cream-deep);position:relative}
+.procedure-img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease);filter:saturate(.83)}
+.procedure-card:hover .procedure-img{transform:scale(1.045)}
+.procedure-content{padding:20px 2px 0;display:flex;flex-direction:column;flex:1}
+.procedure-title{font-size:24px;line-height:1.2;margin-bottom:10px}
+.procedure-desc{color:var(--muted);font-size:13px;line-height:1.85;margin-bottom:18px;flex:1}
+.procedure-link{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;padding:0 0 5px;border:0;border-bottom:1px solid #A9D6E5;background:none;color:var(--rose-deep);font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:gap .2s}
+.procedure-link:hover{gap:16px;color:var(--brown)}
+
+/* Sobre: bloco de imagem e texto em duas metades */
+.about{padding:0;background:var(--cream-deep)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+.about-grid>div:first-child{min-height:650px}
+.about-image{width:100%;height:100%;min-height:650px;object-fit:cover;object-position:center}
+.about-content-wrapper{display:flex;align-items:center;padding:clamp(50px,7vw,105px)}
+.about-text{max-width:560px}
+.about-text h2{font-size:clamp(38px,4vw,56px);line-height:1.08;letter-spacing:-.035em;margin-bottom:22px}
+.about-text>p{color:var(--muted);font-size:14px;line-height:1.9;margin-bottom:15px}
+.features-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px 26px;margin-top:35px;padding-top:30px;border-top:1px solid var(--line)}
+.feature-item{padding:0;background:none;border:0;border-radius:0;border-left:0}
+.feature-item h4{font-family:var(--sans);font-size:12px;font-weight:700;margin-bottom:5px}
+.feature-item p{font-size:11px;line-height:1.7;color:var(--muted);margin:0}
+
+/* Resultados: galeria com moldura mínima */
+.results{padding:125px 0;background:#fffdfa}
+.results-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.result-card{background:transparent;border:0;border-radius:0;overflow:hidden}
+.result-img-wrapper{aspect-ratio:4/4.6;position:relative;overflow:hidden;background:var(--cream-deep)}
+.result-img{width:100%;height:100%;object-fit:cover;filter:saturate(.82);transition:transform .6s var(--ease)}
+.result-card:hover .result-img{transform:scale(1.035)}
+.result-badge{position:absolute;left:14px;bottom:14px;padding:8px 11px;background:rgba(48,42,39,.82);color:white;border-radius:0;font-size:9px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.result-content{padding:17px 2px;text-align:left}
+.result-title{font-size:22px;line-height:1.2;margin-bottom:5px}
+.result-content .section-desc{margin:0;text-align:left;font-size:12px}
+.results-disclaimer{max-width:760px;margin:32px auto 0;text-align:center;font-size:11px;line-height:1.7;color:#8295A3;font-style:normal}
+
+/* Depoimentos: cartões leves e tipografia protagonista */
+.testimonials{padding:112px 0 120px;background:#eee7df}
+.testimonials-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.testimonial-card{min-height:275px;padding:30px 28px;background:rgba(255,253,250,.76);border:1px solid rgba(89,72,63,.09);border-radius:0;display:flex;flex-direction:column;justify-content:space-between}
+.testimonial-stars{color:var(--rose);font-size:13px;letter-spacing:3px;margin-bottom:22px}
+.testimonial-text{color:#526575;font-family:var(--serif);font-size:19px;line-height:1.65;font-style:normal;margin-bottom:26px}
+.testimonial-author{font-family:var(--sans);font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--brown)}
+.demo-notice{max-width:760px;margin:28px auto 0;padding:12px 16px;border:1px solid rgba(185,133,120,.35);border-radius:0;background:rgba(255,253,250,.35);color:#657786;text-align:center;font-size:10px;line-height:1.7}
+
+/* FAQ: lista editorial */
+.faq{padding:120px 0;background:var(--white)}
+.faq .section-header{margin-bottom:48px}
+.faq-container{max-width:850px;margin:0 auto;border-top:1px solid var(--line)}
+.faq-item{margin:0;border-bottom:1px solid var(--line)}
+.faq-question{width:100%;padding:23px 4px;display:flex;align-items:center;justify-content:space-between;gap:20px;text-align:left;background:none;border:0;color:var(--ink);font-family:var(--serif);font-size:20px;font-weight:500;cursor:pointer}
+.faq-question:after{content:"+";font-family:var(--sans);font-size:23px;font-weight:400;color:var(--rose-deep);transition:transform .25s}
+.faq-item.active .faq-question:after{transform:rotate(45deg)}
+.faq-answer{max-height:0;overflow:hidden;padding:0 42px 0 4px;color:var(--muted);font-size:13px;line-height:1.9;transition:max-height .3s ease,padding .3s ease}
+.faq-item.active .faq-answer{max-height:240px;padding-bottom:22px}
+
+/* CTA: acolhedor, com contraste elegante */
+.cta-final{position:relative;overflow:hidden;padding:105px 0;background:#123B5D;color:#fff;text-align:center}
+.cta-final:before,.cta-final:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.12);border-radius:50%;pointer-events:none}
+.cta-final:before{width:520px;height:520px;left:-220px;top:-310px}
+.cta-final:after{width:390px;height:390px;right:-150px;bottom:-260px}
+.cta-final .container{position:relative;z-index:1}
+.cta-final .section-subtitle{color:#A9D6E5}
+.cta-final .section-title{max-width:760px;margin:0 auto 18px;color:#fff;font-size:clamp(39px,5vw,62px)}
+.cta-final p{max-width:570px;margin:0 auto 30px;color:rgba(255,255,255,.76);font-size:14px;line-height:1.85}
+
+/* Rodapé */
+footer{padding:72px 0 25px;background:#282320;color:rgba(255,255,255,.68)}
+.footer-grid{display:grid;grid-template-columns:1.5fr .8fr 1fr;gap:60px;margin-bottom:55px}
+.footer-logo{display:inline-flex;align-items:center;margin-bottom:20px}
+.footer-logo .brand-logo{height:42px;max-width:180px;filter:brightness(0) invert(1)}
+.footer-info p{max-width:390px;margin-bottom:10px;font-size:11px;line-height:1.8;color:rgba(255,255,255,.55)}
+.footer-links h4,.footer-social h4{font-family:var(--sans);font-size:10px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:#A9D6E5;margin-bottom:20px}
+.footer-links ul{display:flex;flex-direction:column;gap:10px}
+.footer-links a,.footer-social a{font-size:11px;color:rgba(255,255,255,.58);transition:color .2s}
+.footer-links a:hover,.footer-social a:hover{color:#fff;padding-left:0}
+.social-icons{display:flex;flex-wrap:wrap;gap:18px}
+.footer-bottom{padding-top:20px;border-top:1px solid rgba(255,255,255,.12);text-align:left;font-size:9px;line-height:1.7;color:rgba(255,255,255,.36)}
+@media(max-width:1000px){
+ .nav-menu{gap:16px}.nav-link{font-size:10px}
+ .header-cta{display:none!important}
+ .hero-grid{grid-template-columns:1fr .45fr;gap:20px}
+ .procedures-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .about-content-wrapper{padding:55px 42px}
+ .footer-grid{gap:35px}
+}
+@media(max-width:768px){
+ .container{width:calc(100% - 40px)}
+ .header-container{height:76px}
+ .brand-logo{height:40px;max-width:160px}
+ .mobile-menu-btn{display:block}
+ .nav-menu{position:fixed;top:76px;left:-100%;width:100%;height:calc(100svh - 76px);padding:28px 32px;background:var(--cream);display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;transition:left .3s var(--ease);box-shadow:0 16px 30px rgba(48,42,39,.08)}
+ .nav-menu.active{left:0}
+ .nav-menu li{border-bottom:1px solid var(--line)}
+ .nav-link{display:block;padding:17px 0;font-size:13px}
+ .hero{min-height:740px;padding:130px 0 75px}
+ .hero-bg-image{object-position:62% center}
+ .hero-overlay {
+     background: rgba(0, 0, 0, 0.58);
+ }
+ .hero-grid{display:block}
+ .hero-content{max-width:600px}
+ .hero-content h1{font-size:clamp(46px,10vw,66px)}
+ .hero-content p{font-size:14px}
+ .hero-grid>div:last-child{display:none}
+ .section-header{margin-bottom:38px}
+ .procedures,.results,.faq{padding:82px 0}
+ .procedures-grid{gap:36px 18px}
+ .procedure-title{font-size:22px}
+ .about-grid{grid-template-columns:1fr}
+ .about-grid>div:first-child,.about-image{min-height:380px;height:380px}
+ .about-content-wrapper{padding:65px 30px}
+ .about-text{max-width:none}
+ .results-grid,.testimonials-grid{grid-template-columns:1fr 1fr}
+ .testimonials{padding:82px 0}
+ .testimonial-card{min-height:250px;padding:25px 22px}
+ .faq{padding:82px 0}
+ .cta-final{padding:82px 0}
+ .footer-grid{grid-template-columns:1fr 1fr;gap:32px}
+ .footer-info{grid-column:1/-1}
+}
+@media(max-width:520px){
+ .container{width:calc(100% - 32px)}
+ .hero{min-height:700px}
+ .hero-content h1{font-size:46px}
+ .hero-buttons{align-items:stretch;flex-direction:column;max-width:330px}
+ .hero-buttons .btn{width:100%}
+ .procedures-grid,.results-grid,.testimonials-grid{grid-template-columns:1fr}
+ .procedure-img-wrapper{aspect-ratio:1.35}
+ .result-img-wrapper{aspect-ratio:1.2}
+ .about-content-wrapper{padding:55px 22px}
+ .about-text h2{font-size:40px}
+ .features-grid{grid-template-columns:1fr;gap:18px}
+ .testimonial-card{min-height:220px}
+ .faq-question{font-size:18px;padding:20px 0}
+ .cta-final .section-title{font-size:40px}
+ .footer-grid{grid-template-columns:1fr;gap:28px}
+ .footer-info{grid-column:auto}
+ .footer-bottom{text-align:center}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
+}
+
+    
+/* Refinamento visual: paleta rosé, areia e marfim + melhor legibilidade */
+:root {
+  --cream: #F1F7FA;
+  --cream-deep: #E3EFF5;
+  --white: #FFFFFF;
+  --ink: #263746;
+  --muted: #657786;
+  --line: rgba(35, 65, 85, .15);
+  --rose: #347FA5;
+  --rose-deep: #245F82;
+  --sage: #A9D6E5;
+  --brown: #123B5D;
+}
+
+body { font-size: 16px; }
+.container { width: min(1220px, calc(100% - 72px)); }
+
+/* Hero com margem real nas laterais e texto afastado da borda */
+.hero {
+  min-height: min(850px, 100svh);
+  padding: 150px 0 100px;
+  background: #e9dcd3;
+}
+.hero-overlay {
+  background: linear-gradient(90deg,
+    rgba(245,238,232,.98) 0%,
+    rgba(245,238,232,.94) 38%,
+    rgba(245,238,232,.66) 66%,
+    rgba(245,238,232,.20) 100%);
+}
+.hero > .container {
+  width: min(1220px, calc(100% - 112px));
+  margin-inline: auto;
+  padding-inline: 12px;
+}
+.hero-grid { grid-template-columns: minmax(0, 1fr) minmax(230px, .72fr); gap: 4vw; }
+.hero-content { max-width: 690px; padding: 26px 30px 26px 0; }
+.hero-content h1 { font-size: clamp(52px, 6.1vw, 82px); line-height: 1.06; }
+.hero-content p { font-size: 17px; line-height: 1.85; max-width: 520px; }
+.section-subtitle { font-size: 12px; letter-spacing: .16em; }
+.btn { font-size: 12px; min-height: 56px; padding-inline: 26px; }
+
+/* Textos de apoio maiores e com contraste reforçado */
+.section-desc { font-size: 16px; line-height: 1.8; }
+.procedure-title { font-size: 26px; }
+.procedure-desc { font-size: 15px; line-height: 1.8; }
+.procedure-link { font-size: 12px; }
+.about-text > p { font-size: 16px; line-height: 1.85; }
+.feature-item h4 { font-size: 14px; }
+.feature-item p { font-size: 14px; line-height: 1.7; }
+.result-content .section-desc { font-size: 14px !important; }
+.result-badge { font-size: 11px; }
+.results-disclaimer { font-size: 13px; }
+.testimonial-text { font-size: 20px; }
+.testimonial-author { font-size: 12px; }
+.demo-notice { font-size: 13px; }
+.faq-question { font-size: 22px; }
+.faq-answer { font-size: 15px; }
+.cta-final p { font-size: 16px; }
+.footer-info p, .footer-links a, .footer-social a { font-size: 13px; }
+.footer-links h4, .footer-social h4 { font-size: 12px; }
+.footer-bottom { font-size: 11px; }
+
+@media (max-width: 1000px) {
+  .hero > .container { width: calc(100% - 64px); }
+  .hero-content { padding-right: 18px; }
+  .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(150px, .36fr); }
+}
+@media (max-width: 768px) {
+  .container { width: calc(100% - 48px); }
+  .hero { min-height: 720px; padding: 128px 0 78px; }
+  .hero > .container { width: calc(100% - 48px); padding-inline: 0; }
+  .hero-overlay {
+    background: linear-gradient(90deg,
+      rgba(245,238,232,.97) 0%,
+      rgba(245,238,232,.91) 68%,
+      rgba(245,238,232,.72) 100%);
+  }
+  .hero-content { max-width: 620px; padding: 24px 8px 24px 0; }
+  .hero-content h1 { font-size: clamp(48px, 8vw, 66px); }
+  .hero-content p { font-size: 16px; }
+  .section-desc { font-size: 15px; }
+  .procedure-desc { font-size: 15px; }
+  .about-text > p { font-size: 15px; }
+  .faq-answer { font-size: 15px; }
+}
+@media (max-width: 520px) {
+  .container { width: calc(100% - 40px); }
+  .hero { min-height: 690px; padding: 118px 0 68px; }
+  .hero > .container { width: calc(100% - 40px); }
+  .hero-content { padding: 20px 2px 20px 0; }
+  .hero-content h1 { font-size: clamp(43px, 11vw, 52px); line-height: 1.08; }
+  .hero-content p { font-size: 16px; line-height: 1.75; }
+  .section-subtitle { font-size: 11px; }
+  .section-desc { font-size: 15px; }
+  .procedure-title { font-size: 25px; }
+  .procedure-desc { font-size: 15px; }
+  .about-text > p { font-size: 15px; }
+  .feature-item h4 { font-size: 14px; }
+  .feature-item p { font-size: 14px; }
+  .testimonial-text { font-size: 19px; }
+  .faq-question { font-size: 19px; }
+  .faq-answer { font-size: 15px; }
+  .cta-final p { font-size: 15px; }
+}
+/* Correção definitiva do Hero */
+.hero {
+    background: #171412 !important;
+}
+
+.hero-overlay {
+    background: rgba(0, 0, 0, 0.58) !important;
+}
+
+.hero-bg-image {
+    filter: none !important;
+    opacity: 1 !important;
+}
+
+.hero-content .section-subtitle {
+    color: #d3b616 !important;
+}
+
+.hero-content h1 {
+    color: #F5FAFC !important;
+}
+
+.hero-content h1 em {
+    color: #7FC1DC !important;
+}
+
+.hero-content p {
+    color: rgba(245, 250, 252, 0.88) !important;
+}
+
+.hero-content .btn-outline {
+    color: #F5FAFC !important;
+    border-color: rgba(169, 214, 229, 0.7) !important;
+}
+
+
+/* =========================================
+   RODAPÉ — IDENTIDADE AZUL
+========================================= */
+
+footer {
+    background: #0D2D49;
+    color: rgba(255, 255, 255, .75);
+}
+
+.footer-links h4,
+.footer-social h4 {
+    color: #A9D6E5;
+}
+
+.footer-bottom {
+    border-top-color: rgba(255, 255, 255, .16);
+}
+
+/* =========================================
+   APRESENTAÇÃO DA MÉDICA
+========================================= */
+
+.doctor-profile {
+    padding: 120px 0;
+    background: #FFFFFF;
+}
+
+.doctor-profile-grid {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    align-items: center;
+    gap: clamp(40px, 7vw, 100px);
+}
+
+.doctor-photo-wrapper {
+    position: relative;
+    height: 620px;
+    background: #E3EFF5;
+    overflow: hidden;
+}
+
+.doctor-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.doctor-info {
+    max-width: 680px;
+}
+
+.doctor-info .section-subtitle {
+    display: block;
+    margin-bottom: 15px;
+}
+
+.doctor-info h2 {
+    font-size: clamp(38px, 4vw, 54px);
+    line-height: 1.12;
+    letter-spacing: -.035em;
+    margin-bottom: 18px;
+}
+
+.doctor-intro {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.85;
+    margin-bottom: 30px;
+}
+
+.doctor-credentials {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    border-top: 1px solid var(--line);
+}
+
+.doctor-credentials li {
+    position: relative;
+    padding: 17px 0 17px 27px;
+    border-bottom: 1px solid var(--line);
+    color: var(--ink);
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+.doctor-credentials li::before {
+    content: "";
+    position: absolute;
+    left: 2px;
+    top: 26px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--rose);
+}
+
+.doctor-credentials strong {
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.doctor-hospitals {
+    margin-top: 25px;
+    padding: 22px 24px;
+    background: var(--cream);
+    border-left: 3px solid var(--rose);
+}
+
+.doctor-hospitals h3 {
+    font-family: var(--sans);
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.doctor-hospitals p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   FILOSOFIA — OFTALMOLOGIA
+========================================= */
+
+.about {
+    background: var(--cream-deep);
+}
+
+.about-text h2 {
+    max-width: 540px;
+}
+
+.about-text .section-subtitle {
+    display: block;
+    margin-bottom: 15px;
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+    .doctor-profile-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .doctor-photo-wrapper {
+        height: 540px;
+    }
+}
+
+@media (max-width: 768px) {
+    .doctor-profile {
+        padding: 82px 0;
+    }
+
+    .doctor-profile-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .doctor-photo-wrapper {
+        height: 480px;
+        max-width: 520px;
+        width: 100%;
+        margin-inline: auto;
+    }
+
+    .doctor-info {
+        max-width: none;
+    }
+
+    .doctor-info h2 {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 520px) {
+    .doctor-photo-wrapper {
+        height: 420px;
+    }
+
+    .doctor-info h2 {
+        font-size: 36px;
+    }
+
+    .doctor-credentials li {
+        font-size: 13px;
+    }
+}
+
+/* Botão flutuante do WhatsApp */
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    left: auto;
+    width: 60px;
+    height: 60px;
+    background-color: #25D366;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    z-index: 9999;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    animation: whatsapp-pulse 2s infinite;
+}
+
+.whatsapp-float:hover {
+    background-color: #1ebe5d;
+    transform: scale(1.1);
+}
+
+.whatsapp-float svg {
+    width: 32px;
+    height: 32px;
+    fill: currentColor;
+}
+
+@keyframes whatsapp-pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.45);
+    }
+    70% {
+        box-shadow: 0 0 0 12px rgba(37, 211, 102, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+    }
+}
+
+@media (max-width: 768px) {
+    .whatsapp-float {
+        width: 54px;
+        height: 54px;
+        bottom: 18px;
+        left: 18px;
+    }
+
+    .whatsapp-float svg {
+        width: 29px;
+        height: 29px;
+    }
+}
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-container">
+            <a href="#inicio" class="logo" aria-label="Dra. Daniela Lima | Oftalmologista — página inicial">
+                <!-- Substitua logo.png pela logo oficial da clínica. -->
+                <img src="images/logo2.png" alt="Dra. Daniela Lima | Oftalmologista" class="brand-logo">
+            </a>
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#inicio" class="nav-link">Início</a></li>
+                    <li><a href="#tratamentos" class="nav-link">Tratamentos</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="#resultados" class="nav-link">Resultados</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+            <div style="display: flex; align-items: center; gap: 1rem;">
+                <a href="https://wa.me/5511944613720?text=Olá,%20gostaria%20de%20agendar%20uma%20avaliação%20na%20Bella%20Derma." target="_blank" class="btn btn-primary header-cta">Agendar avaliação</a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section (Full-width background image layout) -->
+    <section id="inicio" class="hero">
+        <img src="https://www.avivaescolainfantil.com.br/wp-content/uploads/2022/12/oftalmologista-infantil-atendendo-crianca-1280x720-1.jpg" alt="Profissional de estética realizando atendimento em ambiente sofisticado" class="hero-bg-image" fetchpriority="high">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <span class="section-subtitle">OFTALMOLOGIA ESPECIALIZADA</span>
+                    <h1>Um olhar <br>saudável para <br><em>um futuro cheio<br> de possibilidades.</em></h1>
+                    <p>Atendimento oftalmológico especializado em estrabismo, com atenção individualizada e acompanhamento dedicado à saúde visual de crianças.</p>
+                    <div class="hero-buttons">
+                        <a href="https://wa.me/5511944613720?text=Olá,%20gostaria%20de%20agendar%20uma%20avaliação%20pelo%20WhatsApp." target="_blank" class="btn btn-primary">Agendar pelo WhatsApp</a>
+                        <a href="#tratamentos" class="btn btn-outline">Conheça nossos tratamentos</a>
+                    </div>
+                </div>
+                <div></div>
+            </div>
+        </div>
+    </section>
+
+
+<!-- Tratamentos -->
+<section id="tratamentos" class="procedures">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-subtitle">Nossas Especialidades</span>
+            <h2 class="section-title">Cuidado especializado com a saúde dos seus olhos</h2>
+            <p class="section-desc">
+                Conheça os tratamentos e procedimentos oftalmológicos realizados com atenção individualizada e cuidado em cada etapa.
+            </p>
+        </div>
+
+        <div class="procedures-grid">
+
+            <!-- Card 1 - Cirurgia de Estrabismo -->
+            <div class="procedure-card">
+                <div class="procedure-img-wrapper">
+                    <img src="images/Estrabismo.jpg"
+                         alt="Atendimento oftalmológico"
+                         class="procedure-img"
+                         loading="lazy">
+                </div>
+                <div class="procedure-content">
+                    <h3 class="procedure-title">Cirurgia de Estrabismo</h3>
+                    <p class="procedure-desc">
+                        A cirurgia de estrabismo pode ser realizada em crianças e adultos. Entre os possíveis benefícios estão a melhora do alinhamento ocular, da visão binocular e do campo visual em casos específicos, além de benefícios estéticos.
+                    </p>
+                    <a href="https://wa.me/5511944613720?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20para%20avaliar%20a%20possibilidade%20de%20cirurgia%20de%20estrabismo."
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="procedure-link">
+                        Agendar consulta &rarr;
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 2 - Catarata -->
+            <div class="procedure-card">
+                <div class="procedure-img-wrapper">
+                    <img src="images/catarata.webp"
+                         alt="Avaliação oftalmológica"
+                         class="procedure-img"
+                         loading="lazy">
+                </div>
+                <div class="procedure-content">
+                    <h3 class="procedure-title">Catarata</h3>
+                    <p class="procedure-desc">
+                        A catarata é caracterizada pela opacificação do cristalino, a lente natural dos olhos localizada atrás da íris. Pode provocar visão embaçada e dificuldade para enxergar, sendo mais frequente com o avanço da idade.
+                    </p>
+                    <a href="https://wa.me/5511944613720?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20para%20avalia%C3%A7%C3%A3o%20de%20catarata."
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="procedure-link">
+                        Agendar consulta &rarr;
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 3 - Ambliopia -->
+            <div class="procedure-card">
+                <div class="procedure-img-wrapper">
+                    <img src="images/Ambliopia.jpg"
+                         alt="Atendimento e cuidado com a visão"
+                         class="procedure-img"
+                         loading="lazy">
+                </div>
+                <div class="procedure-content">
+                    <h3 class="procedure-title">Ambliopia</h3>
+                    <p class="procedure-desc">
+                        Conhecida popularmente como olho preguiçoso, a ambliopia ocorre quando a visão de um dos olhos não se desenvolve adequadamente durante a infância. O diagnóstico e o tratamento precoces são importantes para o desenvolvimento visual.
+                    </p>
+                    <a href="https://wa.me/5511944613720?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20para%20avalia%C3%A7%C3%A3o%20de%20ambliopia."
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="procedure-link">
+                        Agendar consulta &rarr;
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 4 - Toxina Botulínica -->
+            <div class="procedure-card">
+                <div class="procedure-img-wrapper">
+                    <img src="images/Toxina Botulínica.webp"
+                         alt="Procedimento oftalmológico"
+                         class="procedure-img"
+                         loading="lazy">
+                </div>
+                <div class="procedure-content">
+                    <h3 class="procedure-title">Toxina Botulínica</h3>
+                    <p class="procedure-desc">
+                        No tratamento de determinados casos de estrabismo, a toxina botulínica pode ser aplicada em músculos extraoculares para reduzir temporariamente sua ação e auxiliar no alinhamento dos olhos.
+                    </p>
+                    <a href="https://wa.me/5511944613720?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20para%20conversar%20sobre%20o%20tratamento%20de%20estrabismo%20com%20toxina%20botul%C3%ADnica."
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="procedure-link">
+                        Agendar consulta &rarr;
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 5 - Capsulotomia -->
+            <div class="procedure-card">
+                <div class="procedure-img-wrapper">
+                    <img src="images/Capsulotomia.jpg"
+                         alt="Avaliação da saúde ocular"
+                         class="procedure-img"
+                         loading="lazy">
+                </div>
+                <div class="procedure-content">
+                    <h3 class="procedure-title">Capsulotomia</h3>
+                    <p class="procedure-desc">
+                        Procedimento indicado em casos de opacificação da cápsula posterior, membrana que sustenta a lente intraocular. Essa alteração pode causar diminuição da visão, dificuldade com reflexos e redução da sensibilidade ao contraste.
+                    </p>
+                    <a href="https://wa.me/5511944613720?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20para%20avalia%C3%A7%C3%A3o%20de%20capsulotomia."
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="procedure-link">
+                        Agendar consulta &rarr;
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 6 - Calázio -->
+            <div class="procedure-card">
+                <div class="procedure-img-wrapper">
+                    <img src="images/Calázio.webp"
+                         alt="Cuidado e avaliação oftalmológica"
+                         class="procedure-img"
+                         loading="lazy">
+                </div>
+                <div class="procedure-content">
+                    <h3 class="procedure-title">Calázio</h3>
+                    <p class="procedure-desc">
+                        O calázio é uma lesão inflamatória arredondada na pálpebra, causada pela obstrução de glândulas responsáveis pela produção de secreção sebácea. Em crianças, quando volumoso, pode interferir no desenvolvimento visual.
+                    </p>
+                    <a href="https://wa.me/5511944613720?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20para%20avalia%C3%A7%C3%A3o%20de%20cal%C3%A1zio."
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="procedure-link">
+                        Agendar consulta &rarr;
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 7 - Pterígio -->
+            <div class="procedure-card">
+                <div class="procedure-img-wrapper">
+                    <img src="images/Pterígio.jpg"
+                         alt="Cuidado com a saúde dos olhos"
+                         class="procedure-img"
+                         loading="lazy">
+                </div>
+                <div class="procedure-content">
+                    <h3 class="procedure-title">Pterígio</h3>
+                    <p class="procedure-desc">
+                        O pterígio é o crescimento de um tecido sobre a córnea, geralmente associado à exposição solar e a fatores ambientais. Pode causar vermelhidão, irritação e, em alguns casos, alterações na visão.
+                    </p>
+                    <a href="https://wa.me/5511944613720?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20para%20avalia%C3%A7%C3%A3o%20de%20pter%C3%ADgio."
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="procedure-link">
+                        Agendar consulta &rarr;
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 8 - Teste de Teller -->
+            <div class="procedure-card">
+                <div class="procedure-img-wrapper">
+                    <img src="images/Teste de Teller.jpg"
+                         alt="Avaliação visual infantil"
+                         class="procedure-img"
+                         loading="lazy">
+                </div>
+                <div class="procedure-content">
+                    <h3 class="procedure-title">Teste de Teller</h3>
+                    <p class="procedure-desc">
+                        Exame utilizado para avaliar a acuidade visual de bebês, crianças pequenas e pacientes que não conseguem informar o que estão enxergando. Pode auxiliar na investigação de alterações visuais e no acompanhamento oftalmológico.
+                    </p>
+                    <a href="https://wa.me/5511944613720?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20e%20obter%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20Teste%20de%20Teller."
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="procedure-link">
+                        Agendar consulta &rarr;
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+<!-- Nossa Filosofia -->
+<section id="sobre" class="about">
+    <div class="about-grid">
+
+        <div>
+            <img
+                src="https://www.hospitalveracruz.com.br/wp-content/uploads/2025/08/tecnologia-de-imagem-para-diagnosticos-claros.jpg"
+                alt="Ambiente de atendimento médico"
+                class="about-image"
+                loading="lazy"
+            >
+        </div>
+
+        <div class="about-content-wrapper">
+            <div class="about-text">
+
+                <span class="section-subtitle">Nossa Filosofia</span>
+
+                <h2>Cuidar da visão é cuidar de tudo o que ela permite viver.</h2>
+
+                <p>
+                    Acreditamos que a saúde ocular merece atenção em todas as fases da vida. 
+                    Cada paciente possui necessidades únicas, e por isso o cuidado deve 
+                    começar com uma avaliação criteriosa, escuta atenta e acompanhamento individualizado.
+                </p>
+
+                <p>
+                    Nosso compromisso é oferecer atendimento oftalmológico fundamentado 
+                    no conhecimento médico, na precisão e no acolhimento, buscando sempre 
+                    orientar cada paciente com responsabilidade e dedicação.
+                </p>
+
+                <div class="features-grid">
+
+                    <div class="feature-item">
+                        <h4>Olhar Individualizado</h4>
+                        <p>
+                            Atenção às necessidades e particularidades de cada paciente.
+                        </p>
+                    </div>
+
+                    <div class="feature-item">
+                        <h4>Conhecimento Médico</h4>
+                        <p>
+                            Formação especializada e atualização constante.
+                        </p>
+                    </div>
+
+                    <div class="feature-item">
+                        <h4>Cuidado e Acolhimento</h4>
+                        <p>
+                            Atendimento atencioso em todas as etapas.
+                        </p>
+                    </div>
+
+                    <div class="feature-item">
+                        <h4>Compromisso com a Visão</h4>
+                        <p>
+                            Dedicação à saúde ocular e ao desenvolvimento visual.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+    
+<!-- Formação e Atuação Profissional -->
+<section id="resultados" class="doctor-profile">
+    <div class="container">
+
+        <div class="doctor-profile-grid">
+
+            <!-- Foto da médica -->
+            <div class="doctor-photo-wrapper">
+                <img
+                    src="images/nouser.jpeg"
+                    alt="Dra. Daniela Lima de Jesus, médica oftalmologista"
+                    class="doctor-photo"
+                    loading="lazy"
+                >
+            </div>
+
+            <!-- Informações profissionais -->
+            <div class="doctor-info">
+
+                <span class="section-subtitle">
+                    Formação e Experiência
+                </span>
+
+                <h2>
+                    Dra. Daniela Lima de Jesus
+                </h2>
+
+                <p class="doctor-intro">
+                    Médica oftalmologista com formação pela Universidade de São Paulo
+                    e especialização em áreas dedicadas à saúde ocular.
+                </p>
+
+                <ul class="doctor-credentials">
+
+                    <li>
+                        <strong>Graduação em Medicina</strong> pela Universidade
+                        de São Paulo (USP – 2006).
+                    </li>
+
+                    <li>
+                        <strong>Residência médica em Oftalmologia</strong>
+                        também pela Universidade de São Paulo.
+                    </li>
+
+                    <li>
+                        <strong>Título de Especialista</strong> pelo Conselho
+                        Brasileiro de Oftalmologia.
+                    </li>
+
+                    <li>
+                        <strong>Especialização em Estrabismo, Oftalmopediatria
+                        e Plástica Ocular</strong> pelo Hospital das Clínicas – FMUSP.
+                    </li>
+
+                    <li>
+                        <strong>Doutorado em Ciências Médicas</strong> pela
+                        Universidade de São Paulo (USP – 2015).
+                    </li>
+
+                </ul>
+
+                <div class="doctor-hospitals">
+                    <h3>Atuação em centros cirúrgicos</h3>
+
+                    <p>
+                        Atua nos centros cirúrgicos dos hospitais Santa Cruz,
+                        Sírio-Libanês, Einstein, Sabará, 09 de Julho, Holhos e Hosp.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- Depoimentos -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Depoimentos</span>
+                <h2 class="section-title">O que dizem nossos pacientes</h2>
+                <p class="section-desc">A opinião de quem confia em nosso trabalho para cuidar da própria beleza.</p>
+            </div>
+            <div class="testimonials-grid">
+                <!-- Depoimento 1 -->
+                <div class="testimonial-card">
+                    <div>
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Consulta completa, com todos os exames necessários para o melhor diagnóstico. Doutora extremamente atenciosa, sanou todas as minhas dúvidas"</p>
+                    </div>
+                    <div class="testimonial-author">Ellen Soares.</div>
+                </div>
+                <!-- Depoimento 2 -->
+                <div class="testimonial-card">
+                    <div>
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Tive minha primeira consulta com a Dra. Daniela Lima, fui muito bem atendido, em breve vou realizar minha cirurgia de estrabismo com ela."</p>
+                    </div>
+                    <div class="testimonial-author">Claiton Jesus Souza</div>
+                </div>
+                <!-- Depoimento 3 -->
+                <div class="testimonial-card">
+                    <div>
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Dra. Daniela é extremamente profissional e qualificada, eu e meu filho tivemos um atendimento muito bom em seu novo escritório que está muito bem localizado."</p>
+                    </div>
+                    <div class="testimonial-author">Natália Lima</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+<!-- FAQ -->
+<section id="faq" class="faq">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-subtitle">Dúvidas Frequentes</span>
+            <h2 class="section-title">Tudo o que você precisa saber</h2>
+            <p class="section-desc">
+                Encontre respostas para as principais dúvidas sobre saúde ocular, tratamentos e atendimento oftalmológico.
+            </p>
+        </div>
+
+        <div class="faq-container">
+
+            <!-- Pergunta 1 -->
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Com qual idade a criança deve fazer sua primeira consulta oftalmológica?
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        A avaliação oftalmológica pode ser realizada desde os primeiros meses de vida. O acompanhamento durante a infância é importante para identificar precocemente possíveis alterações na visão e no desenvolvimento visual da criança.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Pergunta 2 -->
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    O que é estrabismo e como identificar?
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        O estrabismo é uma alteração no alinhamento dos olhos, fazendo com que eles apontem para direções diferentes. Pode ser percebido quando um dos olhos desvia para dentro, para fora, para cima ou para baixo. A avaliação oftalmológica é fundamental para investigar a condição.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Pergunta 3 -->
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    O estrabismo tem tratamento?
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        Sim. O tratamento depende do tipo de estrabismo, da idade do paciente e das características de cada caso. Entre as possibilidades estão o uso de óculos, tratamentos para ambliopia, aplicação de toxina botulínica e cirurgia. A indicação é feita após avaliação especializada.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Pergunta 4 -->
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    O estrabismo pode prejudicar a visão da criança?
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        Em alguns casos, o estrabismo pode estar associado à ambliopia, conhecida como olho preguiçoso, condição que compromete o desenvolvimento visual. Por isso, identificar e acompanhar alterações no alinhamento dos olhos durante a infância é muito importante.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Pergunta 5 -->
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    A cirurgia de estrabismo pode ser realizada em adultos?
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        Sim. A cirurgia de estrabismo pode ser indicada tanto para crianças quanto para adultos. A necessidade do procedimento e os possíveis benefícios são avaliados individualmente pelo oftalmologista.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Pergunta 6 -->
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    O que é o Teste de Teller?
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        É um exame utilizado para avaliar a acuidade visual, especialmente em bebês e crianças pequenas que ainda não conseguem responder verbalmente aos testes tradicionais. Ele auxilia o oftalmologista na investigação e no acompanhamento do desenvolvimento visual.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Pergunta 7 -->
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Como funciona a primeira consulta oftalmológica?
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        A consulta envolve a investigação do histórico ocular, a avaliação da saúde dos olhos e a realização dos exames necessários conforme a idade e as necessidades do paciente. A partir dos resultados, o oftalmologista poderá orientar sobre o acompanhamento ou tratamento indicado.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+<!-- CTA Final / Contato via WhatsApp -->
+<section id="contato" class="cta-final">
+    <div class="container">
+        <span class="section-subtitle">Agende sua Consulta</span>
+
+        <h2 class="section-title">
+            A sua visão merece <br>atenção desde o início.
+        </h2>
+
+        <p>
+            A saúde ocular é essencial em todas as fases da vida.
+            Entre em contato e agende uma consulta para receber
+            atendimento oftalmológico especializado e individualizado.
+        </p>
+
+        <a href="https://wa.me/5511944613720?text=Ol%C3%A1!%20Gostaria%20de%20obter%20informa%C3%A7%C3%B5es%20e%20agendar%20uma%20consulta%20oftalmol%C3%B3gica."
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn btn-gold">
+            Agende sua consulta pelo WhatsApp
+        </a>
+    </div>
+</section>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <a href="#inicio" class="footer-logo" aria-label="Dra. Daniela Lima — página inicial">
+                        <!-- Utilize a mesma logo do cabeçalho. -->
+                        <img src="images/logo2.png" alt="Dra. Daniela Lima | Oftalmologia" class="brand-logo">
+                    </a>
+                    <p>Oftalmologista Dra. Daniela Lima de Jesus.</p>
+                    <p>Endereço: Rua Voluntários da Pátria, 560 - sala 904 Santana | <br>São Paulo | SP | CEP: 02010-000</p>
+                    <p>Horário de atendimento:<br> Segunda a Sexta, das 08h às 17h | Sábados, das 08h às 12h</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navegação</h4>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#tratamentos">Procedimentos</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#resultados">Resultados</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Redes Sociais</h4>
+                    <p style="margin-bottom: 1rem; font-size: 0.9rem;">Acompanhe nossos resultados e dicas diárias.</p>
+                    <div class="social-icons">
+                        <a href="https://instagram.com/dra.danilima" target="_blank">Instagram</a>
+                        <a href="https://whatsapp.com" target="_blank">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Dra. Daniela Lima de Jesus| Oftalmologista. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Menu Mobile
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navMenu = document.getElementById('navMenu');
+
+        const setMenuOpen = (open) => {
+            navMenu.classList.toggle('active', open);
+            mobileMenuBtn.textContent = open ? '✕' : '☰';
+            mobileMenuBtn.setAttribute('aria-expanded', String(open));
+            mobileMenuBtn.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+        };
+
+        mobileMenuBtn.addEventListener('click', () => {
+            setMenuOpen(!navMenu.classList.contains('active'));
+        });
+
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => setMenuOpen(false));
+        });
+
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape') setMenuOpen(false);
+        });
+
+        // Accordion FAQ
+        const faqItems = document.querySelectorAll('.faq-item');
+
+        faqItems.forEach(item => {
+            const questionBtn = item.querySelector('.faq-question');
+
+            questionBtn.setAttribute('aria-expanded', 'false');
+
+            questionBtn.addEventListener('click', () => {
+                const isActive = item.classList.contains('active');
+
+                faqItems.forEach(i => {
+                    i.classList.remove('active');
+                    i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+                });
+
+                if (!isActive) {
+                    item.classList.add('active');
+                    questionBtn.setAttribute('aria-expanded', 'true');
+                }
+            });
+        });
+
+        // Sticky Header Efeito Visual
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            header.classList.toggle('scrolled', window.scrollY > 30);
+            header.style.boxShadow = window.scrollY > 30 ? '0 8px 24px rgba(48,42,39,.06)' : 'none';
+        });
+    </script>
+
+    <!-- Botão flutuante do WhatsApp -->
+    <a
+        href="https://wa.me/5511944613720?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20uma%20consulta."
+        class="whatsapp-float"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Entre em contato pelo WhatsApp"
+        title="Fale pelo WhatsApp">
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M16.04 2.67C8.7 2.67 2.73 8.63 2.73 15.97c0 2.35.62 4.64 1.8 6.65l-1.9 6.94 7.1-1.86a13.3 13.3 0 0 0 6.3 1.6h.01c7.34 0 13.3-5.97 13.3-13.31 0-3.56-1.38-6.9-3.9-9.42a13.23 13.23 0 0 0-9.4-3.9Zm0 24.4h-.01c-1.96 0-3.88-.53-5.55-1.53l-.4-.24-4.21 1.1 1.12-4.1-.26-.42a11.04 11.04 0 0 1-1.7-5.91c0-6.08 4.95-11.03 11.04-11.03 2.95 0 5.72 1.15 7.8 3.23a10.96 10.96 0 0 1 3.23 7.8c0 6.08-4.95 11.04-11.03 11.04Zm6.05-8.27c-.33-.16-1.95-.96-2.25-1.07-.3-.11-.52-.16-.74.16-.22.33-.85 1.07-1.04 1.29-.19.22-.39.25-.72.08-.33-.16-1.4-.52-2.66-1.65-.98-.87-1.64-1.95-1.83-2.28-.19-.33-.02-.5.14-.66.15-.14.33-.38.5-.57.17-.19.22-.33.33-.55.11-.22.05-.41-.03-.57-.08-.16-.74-1.78-1.01-2.44-.27-.64-.54-.55-.74-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.12-1.14 2.73s1.17 3.17 1.33 3.39c.16.22 2.3 3.52 5.58 4.94.78.34 1.39.54 1.86.69.78.25 1.49.21 2.05.13.63-.09 1.95-.8 2.22-1.57.27-.77.27-1.42.19-1.57-.08-.14-.3-.22-.63-.38Z"/>
+        </svg>
+    </a>
+</body>
+</html>
